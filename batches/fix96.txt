@@ -1,0 +1,24 @@
+SCRIPT #96 | Audience: CONSUMER | Hook style: DRAMA
+Topic: Responder a una oferta baja sin negociar desde el enojo. HAR.com
+Chip: RESPONDE
+Kicker: No vendas con coraje
+Keyword: CASA
+
+Hook — spoken: Llegó una oferta bajita y ya querías bloquear al comprador.
+       screen: Oferta bajita / coraje grande / *RESPIRA*
+
+Body:
+Respira. Esa cifra puede ser una propuesta inicial, no un ataque personal. Contestar desde el enojo puede cerrar una conversación que todavía tenía camino. Pide a tu agente revisar qué respalda la oferta y preparar una contraoferta que puedas justificar. El comprador puede rechazarla o retirarse; negociar no garantiza acuerdo. Tampoco tienes que aceptar algo que no te conviene. Defender tu precio necesita argumentos, no solamente coraje.
+Soy Josh Marquez, broker con veintiún años de experiencia ayudando a familias y agentes en el Valle.
+
+CTA: Si recibiste una oferta que te molestó, comenta CASA y analicemos cómo responder.
+
+Caption: Una oferta baja no obliga a aceptar ni a contestar con enojo. Evalúa sus fundamentos y una posible contraoferta con tu agente. No hay garantía de acuerdo. Comenta CASA.
+Hashtags: #VenderCasa #Contraoferta #VendedoresArizona #HomePros
+
+Headline: Negocia sin coraje
+Callouts: cifra, enojo
+Checklist: none
+Snap: Defender tu precio necesita argumentos, no solamente coraje.
+Background: street.jpg
+

@@ -1,0 +1,24 @@
+SCRIPT #92 | Audience: CONSUMER | Hook style: PROVOCACIÓN
+Topic: Renta vacacional en Phoenix antes de contar ingresos. City of Phoenix
+Chip: POR NOCHE
+Kicker: Primero confirma
+Keyword: CASA
+
+Hook — spoken: Cobrar por noche suena bonito, hasta que descubres que te faltan permisos.
+       screen: Rentar noches / ¿Ya puedes? / *VERIFICA*
+
+Body:
+¿Comprar para rentar por noche en Phoenix? Publicar fotos no sustituye la autorización. La ciudad exige un permiso para operar rentas de corta estancia. También necesitas revisar las restricciones particulares de la propiedad. Consulta permiso, reglamento y cobertura con la ciudad y los profesionales correspondientes. Incumplir puede traer multas o suspensión. Y tener permiso tampoco garantiza reservas ni ganancias. No cuentes ingresos de una operación que todavía no has confirmado.
+Soy Josh Marquez, broker con veintiún años de experiencia ayudando a familias y agentes en el Valle.
+
+CTA: Si buscas una propiedad para renta vacacional, comenta CASA y revisemos el plan.
+
+Caption: En Phoenix, las rentas de corta estancia requieren permiso municipal. Confirma además restricciones y cobertura. Un permiso no garantiza ocupación ni ingresos. Comenta CASA.
+Hashtags: #RentaVacacional #PhoenixArizona #InversiónInformada #HomePros
+
+Headline: Primero el permiso
+Callouts: fotos, autorización
+Checklist: permiso, reglamento, cobertura
+Snap: Publicar fotos no sustituye la autorización.
+Background: newbuild.jpg
+
