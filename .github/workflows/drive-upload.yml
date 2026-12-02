@@ -1,0 +1,28 @@
+# Copy finished videos from a render release into the HomePros Videos shared drive, where Grok and Muse pick them up.
+# gh workflow run drive-upload.yml -f tag=render-123 -f folder=batch8 -f captions=drive/batch8-captions.csv
+name: Upload to Drive
+on:
+  workflow_dispatch:
+    inputs:
+      tag: { description: 'Render release tag, e.g. render-46775031164', required: true }
+      folder: { description: 'Drive folder name, e.g. batch8 or fixes', required: true }
+      captions: { description: 'captions.csv in the repo (optional), uploaded as captions.csv', required: false, default: '' }
+      only: { description: 'Only these mp4 names, comma separated (optional)', required: false, default: '' }
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q google-api-python-client google-auth
+      - name: Get videos
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          mkdir up && gh release download "${{ inputs.tag }}" -p '*.mp4' -D up
+          if [ -n "${{ inputs.only }}" ]; then for f in up/*.mp4; do echo ",${{ inputs.only }}," | grep -q ",$(basename "$f")," || rm "$f"; done; fi
+          if [ -n "${{ inputs.captions }}" ]; then cp "${{ inputs.captions }}" up/captions.csv; fi
+          ls -la up
+      - name: Upload
+        env:
+          GDRIVE_SA_JSON: ${{ secrets.GDRIVE_SA_JSON }}
+          DRIVE_ID: 0AKO0oAA2GXcTUk9PVA
+        run: python scripts/drive_upload.py "${{ inputs.folder }}" up/* | tee -a "$GITHUB_STEP_SUMMARY"
