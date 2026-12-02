@@ -1,0 +1,263 @@
+SCRIPT #98 | Audience: CONSUMER | Hook style: MYTH
+Topic: Agua y nuevas urbanizaciones en Phoenix. Arizona Department of Water Resources
+Chip: AGUA
+Kicker: No todo se detuvo
+Keyword: CASA
+
+Hook — spoken: ¿Prohibieron todas las casas nuevas por falta de agua? No, así no.
+       screen: ¿Ya no habrá / casas nuevas? / *MITO*
+
+Body:
+En el área de manejo activo de Phoenix, la restricción afecta nuevas autorizaciones basadas en agua subterránea. No es una prohibición de construir. Desarrollos con autorizaciones existentes pueden continuar; otros necesitan fuentes alternativas. Pide respaldo del suministro y confírmalo con Recursos Hídricos antes de comprar terreno. No des por hecho que cualquier lote tiene agua autorizada. El permiso de al lado no es el tuyo.
+Soy Josh Marquez, broker con veintiún años de experiencia ayudando a familias y agentes en el Valle.
+
+CTA: Para revisar qué preguntar sobre el agua de un terreno, comenta CASA.
+
+Caption: Las restricciones de agua subterránea en el área de manejo activo de Phoenix no significan una prohibición total de construir. Verifica el respaldo de suministro del desarrollo. Comenta CASA.
+Hashtags: #AguaEnArizona #CasasNuevas #CompraInformada #HomePros
+
+Headline: Agua con respaldo
+Callouts: restricción, construir
+Checklist: none
+Snap: El permiso de al lado no es el tuyo.
+Background: newbuild.jpg
+
+SCRIPT #100 | Audience: CONSUMER | Hook style: WARNING
+Topic: Incendios: materiales combustibles junto a la vivienda. Forestry & Fire Management
+Chip: BRASAS
+Kicker: Tu patio también
+Keyword: CASA
+
+Hook — spoken: Cuidado: las brasas pueden llegar a tu casa antes que las llamas.
+       screen: Las brasas / llegan primero / *ACTÚA*
+
+Body:
+No hace falta que lleguen las llamas para que empiece el problema. Una brasa puede encender materiales acumulados junto a la vivienda. La recomendación estatal es despejar esa zona. Retira leña, hojas y basura; también mantén limpios techos y canaletas, con ayuda profesional cuando haga falta. Esto reduce riesgos, no garantiza que la casa sobreviva. La prevención también empieza en tu patio.
+Soy Josh Marquez, broker con veintiún años de experiencia ayudando a familias y agentes en el Valle.
+
+CTA: Para conocer qué revisar alrededor de tu propiedad, comenta CASA.
+
+Caption: Las brasas pueden encender materiales acumulados junto a una vivienda. Despejar el entorno y mantener techos y canaletas limpios ayuda a reducir riesgos, pero no elimina el peligro. Comenta CASA.
+Hashtags: #PrevenciónDeIncendios #ProtegeTuCasa #Arizona #HomePros
+
+Headline: Tu patio cuenta
+Callouts: brasa, vivienda
+Checklist: leña, hojas, basura
+Snap: La prevención también empieza en tu patio.
+Background: street.jpg
+
+SCRIPT #99 | Audience: CONSUMER | Hook style: PROVOCACIÓN
+Topic: Amkor en Peoria: inversión anunciada y precio de venta. Amkor Technology
+Chip: PEORIA
+Kicker: Anuncio no es venta
+Keyword: CASA
+
+Hook — spoken: Una fábrica anunciada no convierte tu casa en billete de lotería.
+       screen: Anuncian / una fábrica / *¿FORTUNA?*
+
+Body:
+Amkor anunció una segunda etapa de su complejo de semiconductores en Peoria. Las obras están previstas para finales de dos mil veintisiete. Si vendes cerca, distingue anuncio, construcción y operación. Contrasta tu precio con ventas reales de casas similares. Los empleos proyectados no son compradores confirmados. El calendario puede cambiar, y la inversión no garantiza plusvalía. Una noticia no sustituye una oferta.
+Soy Josh Marquez, broker con veintiún años de experiencia ayudando a familias y agentes en el Valle.
+
+CTA: Si vendes cerca de nuevos proyectos, comenta CASA y analicemos tu competencia.
+
+Caption: Amkor anunció otra etapa de su complejo en Peoria, con obras previstas para finales de 2027. No es una garantía de compradores ni de plusvalía. Al vender, contrasta el anuncio con ventas reales. Comenta CASA.
+Hashtags: #PeoriaArizona #VenderCasa #DesarrolloDeArizona #HomePros
+
+Headline: Anuncio y valor
+Callouts: Amkor, Peoria
+Checklist: anuncio, construcción, operación
+Snap: Los empleos proyectados no son compradores confirmados.
+Background: living.jpg
+
+SCRIPT #104 | Audience: CONSUMER | Hook style: MYTH
+Topic: Vender con una hipoteca que el comprador pueda asumir. Consumer Financial Protection Bureau
+Chip: HIPOTECA
+Kicker: Tu tasa al vender
+Keyword: CASA
+
+Hook — spoken: ¿Tu tasa bajita se puede ir con la casa cuando vendes?
+       screen: Vendes la casa / ¿Y tu tasa? / *DEPENDE*
+
+Body:
+A veces. Algunos préstamos permiten que un comprador calificado asuma la hipoteca existente. No basta con cambiar el nombre en la escritura. Habla primero con quien administra tu préstamo y confirma si aplica. El comprador también necesita cubrir la diferencia entre el saldo y el precio. Además, pregunta cómo obtener tu liberación de responsabilidad. Cambiar de dueño no te libera automáticamente.
+Soy Josh Marquez, broker con veintiún años de experiencia ayudando a familias y agentes en el Valle.
+
+CTA: Si vas a vender y conservas una tasa baja, comenta CASA.
+
+Caption: Ciertas hipotecas pueden ser asumidas por compradores que califican. Confirma las condiciones, la diferencia por cubrir y tu liberación de responsabilidad con quien administra el préstamo. Comenta CASA.
+Hashtags: #VenderCasa #HipotecaAsumible #OpcionesDeVenta #HomePros
+
+Headline: Tasa que se queda
+Callouts: comprador, hipoteca
+Checklist: none
+Snap: Cambiar de dueño no te libera automáticamente.
+Background: newbuild-b.jpg
+
+SCRIPT #103 | Audience: CONSUMER | Hook style: NADIE TE DICE
+Topic: Phoenix: agua reciclada y futura purificación avanzada. City of Phoenix
+Chip: AGUA NUEVA
+Kicker: No es abrir la llave
+Keyword: CASA
+
+Hook — spoken: Nadie te dice esto: Phoenix prepara agua potable donde antes trataba aguas usadas.
+       screen: ¿Agua usada / para beber? / *PURIFICADA*
+
+Body:
+La planta de Cave Creek Road se está preparando para purificar agua reciclada. No es pasarla del drenaje a tu llave: incluye filtros, membranas y desinfección avanzada para remover contaminantes. El agua debe cumplir las normas federales y locales de agua potable. La idea es diversificar el abasto, no dar permiso para desperdiciar ni prometer agua ilimitada. Reutilizar no significa saltarse controles.
+Soy Josh Marquez, broker con veintiún años de experiencia ayudando a familias y agentes en el Valle.
+
+CTA: Para entender qué proyectos de agua debes conocer en Phoenix, comenta CASA.
+
+Caption: Phoenix prepara purificación avanzada en la planta de Cave Creek Road. El agua debe cumplir normas federales y locales de agua potable. No equivale a agua ilimitada. Comenta CASA.
+Hashtags: #AguaEnPhoenix #FuturoDeArizona #Infraestructura #HomePros
+
+Headline: Agua con controles
+Callouts: planta, reciclada
+Checklist: filtros, membranas, desinfección
+Snap: Reutilizar no significa saltarse controles.
+Background: street-b.jpg
+
+SCRIPT #101 | Audience: CONSUMER | Hook style: DRAMA
+Topic: Cambios de obra que retrasan una venta. ArizonaROC
+Chip: OBRAS
+Kicker: Ese extra sí cuenta
+Keyword: CASA
+
+Hook — spoken: Ibas a pintar para vender y terminaste remodelando media casa.
+       screen: Solo pintura / terminó en / *REMODELACIÓN*
+
+Body:
+Primero era una pared. Después cambiaste piso, agregaste iluminación y moviste la cocina. Cada cambio puede alterar costo y calendario, justo cuando querías publicar la casa. Con un contratista autorizado, deja por escrito trabajo, precio y fecha; firmen los cambios antes de ejecutarlos. Coordina esos tiempos con tu agente para no programar fotos con la obra incompleta. Un cambio pequeño también puede atrasar la venta.
+Soy Josh Marquez, broker con veintiún años de experiencia ayudando a familias y agentes en el Valle.
+
+CTA: Si preparas tu casa para vender, comenta CASA y prioricemos las obras.
+
+Caption: Los extras durante una remodelación pueden cambiar el presupuesto y retrasar la publicación de tu casa. Documenta el alcance, costo y calendario de cada cambio con tu contratista. Comenta CASA.
+Hashtags: #VenderCasa #ConstrucciónArizona #RemodelaciónConPlan #HomePros
+
+Headline: Cambios con costo
+Callouts: costo, calendario
+Checklist: trabajo, precio, fecha
+Snap: Un cambio pequeño también puede atrasar la venta.
+Background: living-b.jpg
+
+SCRIPT #106 | Audience: CONSUMER | Hook style: WARNING
+Topic: Hundimiento del suelo y fisuras en terrenos de Arizona. Arizona Geological Survey - AZGS
+Chip: EL SUELO
+Kicker: Lo que no se ve
+Keyword: CASA
+
+Hook — spoken: Ese terreno se ve parejito; eso no demuestra que el suelo sea estable.
+       screen: Terreno plano / ¿Suelo firme? / *INVESTIGA*
+
+Body:
+En partes de Arizona, extraer agua subterránea ha contribuido al hundimiento del suelo y a formar fisuras. Algunas pueden dañar viviendas o infraestructura. No se trata de diagnosticar cada grieta por una foto. Consulta los mapas del Servicio Geológico de Arizona y pide evaluación especializada cuando corresponda. Un mapa orienta; no sustituye estudiar el terreno. Lo barato puede salir caro si ignoras lo que hay debajo.
+Soy Josh Marquez, broker con veintiún años de experiencia ayudando a familias y agentes en el Valle.
+
+CTA: Si buscas terreno en Arizona, comenta CASA y armemos las preguntas correctas.
+
+Caption: En algunas zonas de Arizona existen fisuras relacionadas con el hundimiento del suelo y la extracción de agua subterránea. Consulta mapas oficiales y evaluación especializada cuando corresponda. Comenta CASA.
+Hashtags: #TerrenosArizona #FisurasDelSuelo #CompraInformada #HomePros
+
+Headline: Suelo bajo lupa
+Callouts: hundimiento, fisuras
+Checklist: none
+Snap: Un mapa orienta; no sustituye estudiar el terreno.
+Background: newbuild.jpg
+
+SCRIPT #102 | Audience: CONSUMER | Hook style: DICHO
+Topic: Ruta 30: futuro acceso y construcción por etapas. Arizona Department of Transportation
+Chip: RUTA 30
+Kicker: El mapa no basta
+Keyword: CASA
+
+Hook — spoken: Del dicho al hecho hay mucho trecho, especialmente con una autopista futura.
+       screen: Autopista / en el mapa / *¿CUÁNDO?*
+
+Body:
+¿Te venden una casa prometiendo acceso inmediato a la futura Ruta treinta? Las obras entre la avenida noventa y siete y la autopista doscientos dos están previstas para comenzar en verano de dos mil veintisiete. No está abierto. Consulta el calendario oficial y considera posibles cambios. Calcula tu recorrido con los caminos actuales, no con una conexión futura. Un mapa no es una carretera abierta.
+Soy Josh Marquez, broker con veintiún años de experiencia ayudando a familias y agentes en el Valle.
+
+CTA: Si buscas casa cerca de futuros accesos, comenta CASA y revisemos el proyecto.
+
+Caption: El tramo de la Ruta 30 entre la avenida 97 y la autopista 202 prevé comenzar obras en verano de 2027. El calendario puede cambiar. Calcula tu recorrido con los accesos disponibles hoy. Comenta CASA.
+Hashtags: #Ruta30 #OesteDelValle #InfraestructuraArizona #HomePros
+
+Headline: Ruta por etapas
+Callouts: Ruta treinta, obras
+Checklist: none
+Snap: Un mapa no es una carretera abierta.
+Background: street.jpg
+
+SCRIPT #105 | Audience: CONSUMER | Hook style: CHISTE
+Topic: Mesa: planos preaprobados y requisitos del terreno. Mesa AZ
+Chip: PLANOS
+Kicker: Descargar no basta
+Keyword: CASA
+
+Hook — spoken: La casa no se imprime nomás porque descargaste un plano.
+       screen: Plano listo / ¿Casa lista? / *DESPACIO*
+
+Body:
+Mesa tiene un programa de planos preaprobados. Tener el diseño revisado no significa que tu terreno esté autorizado para empezar. Pueden pedir planos del sitio y del drenaje, además del permiso de construcción. También necesitas autorización del dueño del diseño; podría cobrarte por usarlo. Consulta ubicación, requisitos y derechos con el municipio y el diseñador antes de pagar. El plano adelanta camino, no brinca todo el proceso.
+Soy Josh Marquez, broker con veintiún años de experiencia ayudando a familias y agentes en el Valle.
+
+CTA: Si planeas construir en Mesa, comenta CASA y revisemos qué falta confirmar.
+
+Caption: Los planos preaprobados de Mesa no sustituyen todos los requisitos del terreno ni el permiso de construcción. Confirma también la autorización y posibles costos de uso del diseño. Comenta CASA.
+Hashtags: #ConstruirEnMesa #PlanosDeCasa #ConstrucciónArizona #HomePros
+
+Headline: Diseño no es obra
+Callouts: programa, terreno
+Checklist: ubicación, requisitos, derechos
+Snap: El plano adelanta camino, no brinca todo el proceso.
+Background: living.jpg
+
+SCRIPT #108 | Audience: CONSUMER | Hook style: WARNING
+Topic: Paneles nuevos y el crédito federal residencial vencido. IRS
+Chip: PANELES
+Kicker: Revisa la vigencia
+Keyword: CASA
+
+Hook — spoken: Te ofrecieron paneles con un crédito federal: cuidado con las cuentas viejas.
+       screen: Paneles nuevos / crédito viejo / *VERIFICA*
+
+Body:
+El crédito federal de energía limpia residencial terminó para instalaciones nuevas después de dos mil veinticinco. No es lo mismo que usar créditos anteriores pendientes o un posible apoyo local. Pide al vendedor identificar exactamente qué beneficio incluye en sus cuentas y lleva la propuesta a tu contador. No financies una promesa fiscal. Un incentivo mal calculado puede dejarte pagando más de lo que planeabas.
+Soy Josh Marquez, broker con veintiún años de experiencia ayudando a familias y agentes en el Valle.
+
+CTA: Si estás cotizando paneles, comenta CASA y revisemos qué debes confirmar.
+
+Caption: Para instalaciones nuevas posteriores al 31 de diciembre de 2025, ya no aplica el crédito federal residencial de energía limpia. Los créditos anteriores y apoyos locales son distintos. Confirma tu caso con un contador. Comenta CASA.
+Hashtags: #PanelesSolares #PropietariosArizona #CompraInformada #HomePros
+
+Headline: Solar sin cuentos
+Callouts: federal, pendientes
+Checklist: none
+Snap: No financies una promesa fiscal.
+Background: newbuild-b.jpg
+
+SCRIPT #107 | Audience: CONSUMER | Hook style: PROVOCACIÓN
+Topic: Casa modular y manufacturada: normas distintas. Census.gov
+Chip: DE FÁBRICA
+Kicker: No son lo mismo
+Keyword: CASA
+
+Hook — spoken: Prefabricada no significa lo mismo en todos los anuncios de casas.
+       screen: Dicen / prefabricada / *¿CUÁL?*
+
+Body:
+Una casa modular y una manufacturada pueden salir de fábrica, pero siguen normas distintas. La modular está sujeta a códigos estatales y locales; la manufacturada, a estándares federales de vivienda. Pide la clasificación por escrito. Después consulta instalación, permisos y conexiones con las autoridades correspondientes. No todas las opciones funcionan igual en cualquier lote. Elegir sin confirmar puede atrasar tu proyecto. Prefabricada es una descripción, no toda la respuesta.
+Soy Josh Marquez, broker con veintiún años de experiencia ayudando a familias y agentes en el Valle.
+
+CTA: Para distinguir qué casa te están ofreciendo, comenta CASA antes de contratar.
+
+Caption: Modular y manufacturada no son categorías idénticas. Se rigen por normas distintas. Pide la clasificación y confirma los requisitos de instalación antes de contratar. Comenta CASA.
+Hashtags: #CasasModulares #Construcción #CompraInformada #HomePros
+
+Headline: Fábrica no es todo
+Callouts: modular, normas
+Checklist: instalación, permisos, conexiones
+Snap: Prefabricada es una descripción, no toda la respuesta.
+Background: street-b.jpg
