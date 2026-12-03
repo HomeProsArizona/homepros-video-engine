@@ -1,0 +1,5 @@
+maps/*.jpg
+maps/mosaics.json
+films/*/voice/
+films/*/out/
+films/*/align-*.json

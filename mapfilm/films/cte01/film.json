@@ -1,0 +1,20 @@
+{
+  "id": "CTE-01", "num": "01", "series": "cte",
+  "kicker": { "es": "CONOCE TU ESTADO", "en": "KNOW YOUR STATE" },
+  "title": { "es": [[["LA CIUDAD ", 0], ["MÁS CARA", 1]], [["PARA COMPRAR CASA", 0]]], "en": [[["THE ", 0], ["PRICIEST", 1], [" PLACE", 0]], [["TO BUY A HOME", 0]]] },
+  "source": { "es": "Fuente: Oficina del Censo de EE.UU. · ACS 2025", "en": "Source: U.S. Census Bureau · ACS 2025" },
+  "label": { "es": "VALOR MEDIANO DE LA VIVIENDA", "en": "MEDIAN HOME VALUE" },
+  "listNote": { "es": "Entre las 21 ciudades más grandes de Arizona", "en": "Among Arizona's 21 largest places" },
+  "cta": { "es": ["COMENTA", "ARIZONA"], "en": ["COMMENT", "ARIZONA"] }, "ctaLag": { "es": 0.56, "en": 0.24 },
+  "geo": {
+    "scottsdale": { "kind": "place", "name": "Scottsdale city" }, "queencreek": { "kind": "place", "name": "Queen Creek town" },
+    "flagstaff": { "kind": "place", "name": "Flagstaff city" }, "gilbert": { "kind": "place", "name": "Gilbert town" }, "chandler": { "kind": "place", "name": "Chandler city" }
+  },
+  "stops": [
+    { "keys": ["scottsdale"], "title": "Scottsdale", "rank": "1", "num": 914800, "pre": "$", "cue": "s1", "vcue": "v1" },
+    { "keys": ["queencreek"], "title": "Queen Creek", "rank": "2", "num": 669500, "pre": "$", "cue": "s2", "vcue": "v2" },
+    { "keys": ["flagstaff"], "title": "Flagstaff", "rank": "3", "num": 650700, "pre": "$", "cue": "s3", "vcue": "v3" },
+    { "keys": ["gilbert"], "title": "Gilbert", "rank": "4", "num": 629700, "pre": "$", "cue": "s4", "vcue": "v4" },
+    { "keys": ["chandler"], "title": "Chandler", "rank": "5", "num": 554500, "pre": "$", "cue": "s5", "vcue": "v5" }
+  ]
+}
