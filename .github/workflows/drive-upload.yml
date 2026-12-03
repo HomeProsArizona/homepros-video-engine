@@ -1,5 +1,6 @@
 # Copy finished videos from a render release into the HomePros Videos shared drive, where Grok and Muse pick them up.
 # gh workflow run drive-upload.yml -f tag=render-123 -f folder=batch8 -f captions=drive/batch8-captions.csv
+# New batch (Dec 3 workflow): add -f opusclip=true to also fill opusclip-upload/<folder>/ and write READY.txt last.
 name: Upload to Drive
 on:
   workflow_dispatch:
@@ -10,6 +11,7 @@ on:
       captions: { description: 'captions.csv in the repo (optional), uploaded as captions.csv', required: false, default: '' }
       only: { description: 'Only these mp4 names, comma separated (optional)', required: false, default: '' }
       suffix: { description: 'Add to every mp4 name, e.g. -v2 (optional)', required: false, default: '' }
+      opusclip: { description: 'Also copy the mp4s to opusclip-upload/<folder>/ and write READY.txt last (for the OpusClip website upload)', type: boolean, default: false }
       extra: { description: 'Another repo file to upload under its own name, e.g. drive/changes.csv (optional)', required: false, default: '' }
 jobs:
   upload:
@@ -39,3 +41,13 @@ jobs:
           GDRIVE_SA_JSON: ${{ secrets.GDRIVE_SA_JSON }}
           DRIVE_ID: 0AKO0oAA2GXcTUk9PVA
         run: python scripts/drive_upload.py "${{ inputs.folder }}" up/* | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: OpusClip upload queue
+        if: ${{ inputs.opusclip }}
+        env:
+          GDRIVE_SA_JSON: ${{ secrets.GDRIVE_SA_JSON }}
+          DRIVE_ID: 0AKO0oAA2GXcTUk9PVA
+        run: |
+          python scripts/drive_upload.py "opusclip-upload/${{ inputs.folder }}" up/*.mp4 | tee -a "$GITHUB_STEP_SUMMARY"
+          n=$(ls up/*.mp4 | wc -l)
+          { echo "ready $(date -u +%FT%TZ)"; echo "files $n"; ls up/*.mp4 | xargs -n1 basename; } > READY.txt
+          python scripts/drive_upload.py "opusclip-upload/${{ inputs.folder }}" READY.txt | tee -a "$GITHUB_STEP_SUMMARY"
