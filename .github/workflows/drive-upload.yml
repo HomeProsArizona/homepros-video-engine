@@ -4,7 +4,8 @@ name: Upload to Drive
 on:
   workflow_dispatch:
     inputs:
-      tag: { description: 'Render release tag, e.g. render-46775031164', required: true }
+      tag: { description: 'Render release tag, e.g. render-46775031164 (or leave empty and use urls)', required: false, default: '' }
+      urls: { description: 'Instead of a release: space-separated name.mp4=https://... pairs, e.g. OpusClip HD export links (optional)', required: false, default: '' }
       folder: { description: 'Drive folder name, e.g. batch8 or fixes', required: true }
       captions: { description: 'captions.csv in the repo (optional), uploaded as captions.csv', required: false, default: '' }
       only: { description: 'Only these mp4 names, comma separated (optional)', required: false, default: '' }
@@ -17,9 +18,17 @@ jobs:
       - uses: actions/checkout@v4
       - run: pip install -q google-api-python-client google-auth
       - name: Get videos
-        env: { GH_TOKEN: '${{ github.token }}' }
+        env: { GH_TOKEN: '${{ github.token }}', TAG: '${{ inputs.tag }}', URLS: '${{ inputs.urls }}' }
         run: |
-          mkdir up && gh release download "${{ inputs.tag }}" -p '*.mp4' -D up
+          mkdir up
+          if [ -n "$TAG" ]; then gh release download "$TAG" -p '*.mp4' -D up; fi
+          for pair in $URLS; do
+            name="${pair%%=*}"; url="${pair#*=}"
+            case "$name" in *.mp4) ;; *) echo "bad name: $name"; exit 1;; esac
+            case "$name" in */*|..*) echo "bad name: $name"; exit 1;; esac
+            curl -fsSL --retry 3 -o "up/$name" "$url"
+          done
+          if [ -z "$(ls up)" ]; then echo "no videos: give tag or urls"; exit 1; fi
           if [ -n "${{ inputs.only }}" ]; then for f in up/*.mp4; do echo ",${{ inputs.only }}," | grep -q ",$(basename "$f")," || rm "$f"; done; fi
           if [ -n "${{ inputs.suffix }}" ]; then for f in up/*.mp4; do mv "$f" "${f%.mp4}${{ inputs.suffix }}.mp4"; done; fi
           if [ -n "${{ inputs.extra }}" ]; then cp "${{ inputs.extra }}" up/; fi
