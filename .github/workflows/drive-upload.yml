@@ -1,6 +1,7 @@
 # Copy finished videos from a render release into the HomePros Videos shared drive, where Grok and Muse pick them up.
 # gh workflow run drive-upload.yml -f tag=render-123 -f folder=batch8 -f captions=drive/batch8-captions.csv
 # New batch (Dec 3 workflow): add -f opusclip=true to also fill opusclip-upload/<folder>/ and write READY.txt last.
+# Add -f queue_only=true to fill only opusclip-upload/<folder>/ (film -ENJ files, tests).
 name: Upload to Drive
 on:
   workflow_dispatch:
@@ -12,6 +13,7 @@ on:
       only: { description: 'Only these mp4 names, comma separated (optional)', required: false, default: '' }
       suffix: { description: 'Add to every mp4 name, e.g. -v2 (optional)', required: false, default: '' }
       opusclip: { description: 'Also copy the mp4s to opusclip-upload/<folder>/ and write READY.txt last (for the OpusClip website upload)', type: boolean, default: false }
+      queue_only: { description: 'With opusclip: skip the posting folder and fill only opusclip-upload/<folder>/ (e.g. -ENJ film files, tests)', type: boolean, default: false }
       extra: { description: 'Another repo file to upload under its own name, e.g. drive/changes.csv (optional)', required: false, default: '' }
 jobs:
   upload:
@@ -37,6 +39,7 @@ jobs:
           if [ -n "${{ inputs.captions }}" ]; then cp "${{ inputs.captions }}" up/captions.csv; fi
           ls -la up
       - name: Upload
+        if: ${{ !(inputs.opusclip && inputs.queue_only) }}
         env:
           GDRIVE_SA_JSON: ${{ secrets.GDRIVE_SA_JSON }}
           DRIVE_ID: 0AKO0oAA2GXcTUk9PVA
