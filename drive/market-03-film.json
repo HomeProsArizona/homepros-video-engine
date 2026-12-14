@@ -4,7 +4,7 @@
   "name": "new-listings-november",
   "style": "chalkboard",
   "day": "2026-12-18",
-  "status": "queued",
+  "status": "scheduled",
   "queued_at": "2026-12-13T23:04:35Z",
   "warned": false,
   "versions": {
@@ -20,5 +20,12 @@
       "title": "HomePros Advantage | New Listings Slowed Sharply in November",
       "caption": "HomePros Advantage | Danae Marquez\n\n📉 Only 6,065 new listings hit the Greater Phoenix ARMLS market in November 2026.\n\n🔻 Down 9.0% from 6,663 in November 2025\n📅 November brought 67% as many new listings as October\n📊 Over the previous 25 years, that figure ranged from 72% to 91%\n\n💚 Buyers: there's less new to choose from heading into the holidays.\n🧡 Sellers: Cromford says this is low volume, not a rush for the exits.\n\nBuying or selling? Message us before you decide.\n\nSource: The Cromford Report (cromfordreport.com), © 2026 Cromford Associates LLC. Data as of December 2, 2026. Preliminary figures.\n\n#ArizonaRealEstate #PhoenixHomes #HousingMarket"
     }
-  }
+  },
+  "scheduled_at": "2026-12-14T17:55:00Z",
+  "opusclip_projects": {
+    "ES": "P3121413BS5s",
+    "ENJ": "P3121413DXAN",
+    "END": "P3121413DJhY"
+  },
+  "note": "Approval requests created; posts go live only after Josh opens both approval links."
 }
