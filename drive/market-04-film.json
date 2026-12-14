@@ -1,0 +1,24 @@
+{
+  "id": "MF-0fb89f5d",
+  "folder": "market-04",
+  "name": "more-homes-fewer-sales",
+  "style": "neon-tubes",
+  "day": "2026-12-20",
+  "status": "queued",
+  "queued_at": "2026-12-14T18:05:45Z",
+  "warned": false,
+  "versions": {
+    "ES": {
+      "title": "HomePros | Más casas, menos ventas: inicio de diciembre a favor de los compradores",
+      "caption": "HomePros | Josh Marquez\n\n🏘️ 27,454 propiedades activas en el área de Phoenix: la cifra más alta para un 1 de diciembre desde 2010.\n\n📦 11.4% más que hace un año\n📝 5,376 contratos nuevos en noviembre\n📉 22.7% menos que en noviembre de 2025\n\n💚 Compradores: hay más casas para elegir.\n🧡 Vendedores: con mucho inventario y pocos contratos, el precio correcto desde el primer día importa más que nunca.\n\n¿Vas a comprar o vender? Escríbeme antes de decidir.\n📞 (602) 693-0218\n\nFuente: The Cromford Report (cromfordreport.com), © 2026 Cromford Associates LLC. Datos al 4 de diciembre de 2026. Propiedades activas sin contar UCB y CCBS.\n\n#BienesRaicesArizona #MercadoInmobiliario #Phoenix"
+    },
+    "ENJ": {
+      "title": "HomePros | More Homes, Fewer Sales: Early December Favors Buyers",
+      "caption": "HomePros | Josh Marquez\n\n🏘️ 27,454 active listings across Greater Phoenix: the highest December 1 count since 2010.\n\n📦 11.4% above a year ago\n📝 5,376 new contracts accepted in November\n📉 Down 22.7% from November 2025\n\n💚 Buyers: you have more homes to choose from.\n🧡 Sellers: with high supply and few contracts, pricing right from day one matters more than ever.\n\nBuying or selling? Message me before you decide.\n📞 (602) 693-0218\n\nSource: The Cromford Report (cromfordreport.com), © 2026 Cromford Associates LLC. Data as of December 4, 2026. Active listings exclude UCB and CCBS.\n\n#ArizonaRealEstate #PhoenixHomes #HousingMarket"
+    },
+    "END": {
+      "title": "HomePros Advantage | More Homes, Fewer Sales: Early December Favors Buyers",
+      "caption": "HomePros Advantage | Danae Marquez\n\n🏘️ 27,454 active listings across Greater Phoenix: the highest December 1 count since 2010.\n\n📦 11.4% above a year ago\n📝 5,376 new contracts accepted in November\n📉 Down 22.7% from November 2025\n\n💚 Buyers: you have more homes to choose from.\n🧡 Sellers: with high supply and few contracts, pricing right from day one matters more than ever.\n\nBuying or selling? Message us before you decide.\n\nSource: The Cromford Report (cromfordreport.com), © 2026 Cromford Associates LLC. Data as of December 4, 2026. Active listings exclude UCB and CCBS.\n\n#ArizonaRealEstate #PhoenixHomes #HousingMarket"
+    }
+  }
+}
