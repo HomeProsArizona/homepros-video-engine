@@ -4,7 +4,7 @@
   "name": "valley-cities-favor-buyers",
   "style": "satellite-briefing",
   "day": "2026-12-21",
-  "status": "queued",
+  "status": "scheduled",
   "queued_at": "2026-12-15T18:11:13Z",
   "warned": false,
   "versions": {
@@ -20,5 +20,17 @@
       "title": "HomePros Advantage | 14 Valley Cities Now Favor Buyers, the Most Since 2022",
       "caption": "HomePros Advantage | Danae Marquez\n\n🏙️ 14 of the 18 large Valley cities now favor buyers: the most since December 2022.\n\n📍 Scottsdale (117.5) is the only seller's market\n🔻 Maricopa (40.5) is the strongest buyer's market\n📊 Below 90 on the Cromford Market Index (CMI) is a buyer's market\n\n💚 Buyers: in most of the Valley you have plenty of homes to choose from and room to negotiate.\n🧡 Sellers: price for your own city's market and be ready to negotiate.\n\nBuying or selling? Message us before you decide.\n\nSource: The Cromford Report (cromfordreport.com), © 2026 Cromford Associates LLC. Data as of December 3, 2026.\n\n#ArizonaRealEstate #PhoenixHomes #HousingMarket"
     }
-  }
+  },
+  "scheduled_at": "2026-12-16T17:50:00Z",
+  "opusclip_projects": {
+    "ES": "P31216135FBH",
+    "ENJ": "P3121613BDCd",
+    "END": "P31216139Fh6"
+  },
+  "approval_tokens": {
+    "ES": "v2.nkBc_jcn5z2xQ0PrhpB26w",
+    "END": "v2.sLwUJdQGpGB9etWfozHpdg",
+    "ENJ": "v2.VmMo9BhgDqO-1hGuXAArnA"
+  },
+  "note": "Approval requests created; posts go live only after Josh opens both approval links. Facebook page 'Danae Marquez' not connected in OpusClip; skipped for END."
 }
