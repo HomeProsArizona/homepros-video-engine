@@ -4,7 +4,7 @@
   "name": "smaller-cities-favor-buyers",
   "style": "pictogram-motion",
   "day": "2026-12-23",
-  "status": "queued",
+  "status": "scheduled",
   "queued_at": "2026-12-16T18:00:08Z",
   "warned": false,
   "versions": {
@@ -22,5 +22,17 @@
     }
   },
   "drive_folder": "https://drive.google.com/drive/folders/1sS_nZs5NaGrV3moZRjRGn2mweAtxWQlC",
-  "opusclip_upload_folder": "https://drive.google.com/drive/folders/1ZQa2zdIIxlM7hSt05J33OTr05GF81b6T"
+  "opusclip_upload_folder": "https://drive.google.com/drive/folders/1ZQa2zdIIxlM7hSt05J33OTr05GF81b6T",
+  "scheduled_at": "2026-12-17T17:50:00Z",
+  "opusclip_projects": {
+    "ES": "P31217136E6p",
+    "ENJ": "P3121713AaqA",
+    "END": "P31217138sCc"
+  },
+  "approval_tokens": {
+    "ES": "v2.MDhvGgzp-EKWN7luomC1Iw",
+    "END": "v2.JnXLDrnsLfs2vHGNjO2crA",
+    "ENJ": "v2.ZuwFI_YYQaUHuf4ISuGYpg"
+  },
+  "note": "Approval requests created; posts go live only after Josh opens both approval links. Facebook page 'Danae Marquez' not connected in OpusClip; skipped for END."
 }
