@@ -4,7 +4,7 @@
   "name": "houses-hold-value-vs-condos",
   "style": "blueprint",
   "day": "2026-12-25",
-  "status": "queued",
+  "status": "scheduled",
   "queued_at": "2026-12-17T17:55:05Z",
   "warned": false,
   "versions": {
@@ -22,5 +22,10 @@
     }
   },
   "drive_folder": "https://drive.google.com/drive/folders/1RGdwIeKKBwIAeUuEoemlEJIBZa_CheXv",
-  "opusclip_upload_folder": "https://drive.google.com/drive/folders/12m_gOFlq2Wujr0g2Tqo9RbGiKlSBrnKD"
+  "opusclip_upload_folder": "https://drive.google.com/drive/folders/12m_gOFlq2Wujr0g2Tqo9RbGiKlSBrnKD",
+  "scheduled_at": "2026-12-18T17:41:19Z",
+  "approval_links": [
+    "https://clip.opus.pro/agent-approvals#v2.zKIHLAM3_5einq1XY2Gi9Q,v2.o63Z5nHaPWReXLKGI2JMnA,v2.pgp_MA1OYwkLLr1VT7y0sQ,v2.-Iy9_tipMW1884NeWXmpCg,v2.dy0epxKygXewva4R7iMM7Q,v2.Th29D-kSeFHBXUoIcwCMVA,v2.b7vph898x5b7Wmui2EhMqg,v2.ePrLH2zbcHN4Qjt6QXir7A,v2.5i2k9Kddu_DtPZnGw8n3mg,v2.jF0e_WT6kKpdRBHPUNeqyQ,v2.rXlz8qUdCaniyYAr0uLydQ,v2.4Xf25RyVZPYxgZxxZZx3dw,v2.ag-MQuLqlBjn5cfswdkdbw,v2.khytaFLL0Ixx7AgoAoEUtw,v2.XbUQyyZBDaTLABctrsDNxQ,v2.6cXQsn3kIx3km97iYn2swQ",
+    "https://clip.opus.pro/agent-approvals#v2.SG798Lq_RHkfoXHGbAfd5Q,v2.2Vh1zqnGYafUmhSarzs_Kg,v2.DBc7iBJ_5pgLhu434uCu2g,v2._-B9xxngqw4V-x7TmoJitA,v2.U8m1RYoIGIMYU-U_EdqDyA,v2.CkDkpZWUOc8SrUi3bJoylQ,v2.HdrlFvHsxHfOiS4KmPjsjw,v2.d5DJuDTO9jd2xe-ngpVPhg"
+  ]
 }
