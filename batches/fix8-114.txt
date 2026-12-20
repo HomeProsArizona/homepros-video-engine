@@ -1,0 +1,25 @@
+SCRIPT #114 | Audience: CONSUMER | Hook style: DICHO
+Topic: Terrenos: disponibilidad eléctrica no equivale a conexión
+Chip: SIN LUZ
+Kicker: El poste no basta
+Keyword: CASA
+
+Hook — spoken: Ese poste enfrente del terreno no significa que ya tienes luz.
+       screen: Poste enfrente / ¿Luz lista? / *DEPENDE*
+
+Body:
+Una carta de disponibilidad eléctrica no siempre garantiza conexión. La compañía puede pedir obras o derechos de paso, además de aportaciones para construir la infraestructura. Solicita por escrito capacidad, costos y plazos al proveedor para ese lote. No te quedes con lo que promete el anuncio. Tener cables cerca no significa que ya puedas prender un foco. Una conexión pendiente puede frenar toda la construcción.
+Soy Josh Marquez, broker con veintiún años de experiencia ayudando a familias y agentes en el Valle.
+
+CTA: Si estás viendo terrenos, comenta CASA y revisemos qué confirmar con el proveedor.
+
+Caption: Un poste cercano o una carta de disponibilidad no garantizan conexión eléctrica. El proyecto puede requerir obras, derechos de paso y pagos adicionales. Confirma las condiciones del lote con el proveedor. Comenta CASA.
+Hashtags: #TerrenosArizona #Construcción #ServiciosDelTerreno #HomePros
+
+Headline: Conectar cuesta
+Callouts: carta, conexión
+Checklist: capacidad, costos, plazos
+Snap: Una conexión pendiente puede frenar toda la construcción.
+Background: desert.jpg
+Versus: La compañía puede pedir obras = Carta: disponibilidad | Realidad: obras, derechos y pagos
+Stamp: Tener cables cerca = SIN LUZ / TODAVÍA

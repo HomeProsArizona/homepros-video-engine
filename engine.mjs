@@ -626,7 +626,9 @@ async function buildPops(job, bodyLen, work) {
   for (const p of job.stamps || []) { const t = T(p.phrase); if (t != null) items.push({ kind: 'stamp', t, len: 1.6, text: p.text }); else log('pop phrase not in body:', p.phrase); }
   for (const p of job.versus || []) { const t = T(p.phrase); if (t != null) items.push({ kind: 'vs', t, len: 4.4, text: p.text }); else log('pop phrase not in body:', p.phrase); }
   if (!items.length) return null;
-  for (const x of items) x.t = Math.max(0.2, Math.min(x.t, bodyLen - x.len - 0.2));
+  // never on top of the opening headline (it fills the first ~3 s of the body)
+  const t0 = job.headline ? 3.2 : 0.2;
+  for (const x of items) { if (x.t < t0) log('pop moved after the headline:', x.kind); x.t = Math.max(t0, Math.min(x.t, bodyLen - x.len - 0.2)); }
   const s0 = Math.max(0, Math.min(...items.map(x => x.t)) - 0.2);
   const end = Math.min(bodyLen, Math.max(...items.map(x => x.t + x.len)) + 0.4);
   const ms = v => ((v - s0) * 1000).toFixed(0) + 'ms';

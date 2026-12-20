@@ -1,0 +1,25 @@
+SCRIPT #116 | Audience: CONSUMER | Hook style: NADIE TE DICE
+Topic: Valor de venta frente al costo de reconstrucción
+Chip: COBERTURA
+Kicker: Venta no es costo
+Keyword: CASA
+
+Hook — spoken: Nadie te dice esto: tu casa puede valer menos y costar más reconstruirla.
+       screen: ¿Vale menos? / Reconstruir / puede costar / *MÁS*
+
+Body:
+Vender tu casa y reconstruirla son cuentas distintas. El precio del mercado no dicta cuánto cuestan los materiales y la mano de obra. Reducir la cobertura porque bajó el valor de venta puede dejarte corto después de un incendio. Pide a tu aseguradora revisar cuánto costaría reconstruir y qué límites tiene tu póliza. No ajustes esa protección siguiendo solamente un estimado de internet. El mercado no paga la reconstrucción.
+Soy Josh Marquez, broker con veintiún años de experiencia ayudando a familias y agentes en el Valle.
+
+CTA: Si estás revisando tu póliza de vivienda, comenta CASA para conocer qué preguntar.
+
+Caption: El valor de venta y el costo de reconstrucción no son lo mismo. Revisa los límites de tu póliza con tu aseguradora; reducir cobertura por una baja del mercado puede dejarte desprotegido. Comenta CASA.
+Hashtags: #ProtegeTuCasa #CoberturaDeVivienda #PropietariosArizona #HomePros
+
+Headline: Valor y protección
+Callouts: precio, materiales
+Checklist: none
+Snap: El mercado no paga la reconstrucción.
+Background: construction.jpg
+Versus: El precio del mercado no dicta = Venta: precio del mercado | Reconstruir: materiales y mano de obra
+Stamp: puede dejarte corto = TE QUEDAS / CORTO

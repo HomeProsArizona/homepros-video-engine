@@ -1,0 +1,25 @@
+SCRIPT #111 | Audience: CONSUMER | Hook style: WARNING
+Topic: Pagar tarjetas con deuda respaldada por la vivienda
+Chip: DEUDAS
+Kicker: Cambias el riesgo
+Keyword: CASA
+
+Hook — spoken: Cuidado: pagar tarjetas con tu hipoteca puede poner tu casa en juego.
+       screen: Bajas tarjetas / comprometes / tu casa / *CUIDADO*
+
+Body:
+Cambias el saldo de las tarjetas por otro préstamo, pero no desaparece la deuda. Ahora tu vivienda queda como garantía. Si incumples, podrías perderla. Compara plazo, cargos e intereses con un prestamista y un asesor de crédito. Si además vuelves a cargar las tarjetas, puedes terminar con ambos pagos. Una mensualidad menor tampoco asegura un costo total menor. Juntar deudas no corrige gastar de más.
+Soy Josh Marquez, broker con veintiún años de experiencia ayudando a familias y agentes en el Valle.
+
+CTA: Para entender qué implica usar tu casa para pagar deudas, comenta CASA.
+
+Caption: Usar un préstamo respaldado por tu vivienda para pagar tarjetas cambia el riesgo. Puedes tener costos adicionales y perder la casa si incumples. Compara el plazo y el costo total, no solo la mensualidad. Comenta CASA.
+Hashtags: #Deudas #Hipoteca #ProtegeTuCasa #HomePros
+
+Headline: Deuda con riesgo
+Callouts: saldo, vivienda
+Checklist: plazo, cargos, intereses
+Snap: Juntar deudas no corrige gastar de más.
+Background: openliving.jpg
+Versus: Ahora tu vivienda queda como garantía = Antes: deuda de tarjetas | Después: tu casa como garantía
+Stamp: Si incumples = PODRÍAS / PERDERLA

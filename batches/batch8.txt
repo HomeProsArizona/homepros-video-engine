@@ -73,7 +73,7 @@ Callouts: saldo, vivienda
 Checklist: plazo, cargos, intereses
 Snap: Juntar deudas no corrige gastar de más.
 Background: openliving.jpg
-Versus: Cambias el saldo = Antes: deuda de tarjetas | Después: tu casa como garantía
+Versus: Ahora tu vivienda queda como garantía = Antes: deuda de tarjetas | Después: tu casa como garantía
 Stamp: Si incumples = PODRÍAS / PERDERLA
 
 SCRIPT #112 | Audience: CONSUMER | Hook style: MYTH
@@ -151,7 +151,7 @@ Callouts: carta, conexión
 Checklist: capacidad, costos, plazos
 Snap: Una conexión pendiente puede frenar toda la construcción.
 Background: desert.jpg
-Versus: Una carta de disponibilidad = Carta: disponibilidad | Realidad: obras, derechos y pagos
+Versus: La compañía puede pedir obras = Carta: disponibilidad | Realidad: obras, derechos y pagos
 Stamp: Tener cables cerca = SIN LUZ / TODAVÍA
 
 SCRIPT #115 | Audience: CONSUMER | Hook style: PROVOCACIÓN
@@ -203,7 +203,7 @@ Callouts: precio, materiales
 Checklist: none
 Snap: El mercado no paga la reconstrucción.
 Background: construction.jpg
-Versus: Vender tu casa y reconstruirla = Venta: precio del mercado | Reconstruir: materiales y mano de obra
+Versus: El precio del mercado no dicta = Venta: precio del mercado | Reconstruir: materiales y mano de obra
 Stamp: puede dejarte corto = TE QUEDAS / CORTO
 
 SCRIPT #117 | Audience: CONSUMER | Hook style: WARNING
@@ -255,7 +255,7 @@ Callouts: troca, alcance
 Checklist: nombre, vigencia, especialidad
 Snap: La licencia se verifica, no se presume.
 Background: construction-b.jpg
-Slam: Un número pintado en la troca = ¿UN NÚMERO / EN LA *TROCA*?
+Slam: La autorización tiene un alcance = LA LICENCIA / TIENE *LÍMITES*
 Stamp: Una licencia ajena o inadecuada = RECLAMOS / EN RIESGO
 
 SCRIPT #119 | Audience: CONSUMER | Hook style: MYTH

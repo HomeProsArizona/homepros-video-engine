@@ -1,0 +1,25 @@
+SCRIPT #118 | Audience: CONSUMER | Hook style: CHISTE
+Topic: La licencia del contratista debe cubrir el trabajo
+Chip: LICENCIA
+Kicker: No sirve para todo
+Keyword: CASA
+
+Hook — spoken: El contratista trae licencia, no poderes mágicos para hacer cualquier trabajo.
+       screen: Trae licencia / ¿Para todo? / *NO*
+
+Body:
+Un número pintado en la troca no basta. La autorización tiene un alcance, y no todas las clasificaciones permiten lo mismo. En el registro estatal verifica nombre, vigencia y especialidad; confirma además que quien te vende el trabajo representa a esa empresa. Si algo no coincide, acláralo con la autoridad antes de contratar. Una licencia ajena o inadecuada puede complicar tus reclamaciones. La licencia se verifica, no se presume.
+Soy Josh Marquez, broker con veintiún años de experiencia ayudando a familias y agentes en el Valle.
+
+CTA: Si vas a contratar una obra en Arizona, comenta CASA para conocer qué verificar.
+
+Caption: Verifica que la licencia esté vigente, corresponda a la empresa y permita el trabajo contratado. Confirma también que quien negocia contigo represente a esa empresa. Comenta CASA.
+Hashtags: #ContratistasArizona #Construcción #RemodelaciónResponsable #HomePros
+
+Headline: Licencia correcta
+Callouts: troca, alcance
+Checklist: nombre, vigencia, especialidad
+Snap: La licencia se verifica, no se presume.
+Background: construction-b.jpg
+Slam: La autorización tiene un alcance = LA LICENCIA / TIENE *LÍMITES*
+Stamp: Una licencia ajena o inadecuada = RECLAMOS / EN RIESGO
