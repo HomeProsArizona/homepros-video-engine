@@ -33,7 +33,7 @@ on:
         description: 'Rebuild finished jobs from existing HeyGen clips (no HeyGen cost)'
         type: boolean
         default: false
-concurrency: { group: render, cancel-in-progress: false }
+concurrency: { group: render-b8, cancel-in-progress: false }
 permissions: { contents: write }
 jobs:
   render:
