@@ -1,0 +1,285 @@
+SCRIPT #109 | Audience: CONSUMER | Hook style: PROVOCACIÓN
+Topic: Oferta de contado y cesión del contrato
+Chip: DE CONTADO
+Kicker: ¿Quién te compra?
+Keyword: CASA
+
+Hook — spoken: Te ofrecieron efectivo por tu casa… pero quizá quieren vender tu contrato.
+       screen: Ofrecen dinero / ¿Y compran? / *PREGUNTA*
+
+Body:
+Hay compradores mayoristas que firman para después ceder el contrato a otra persona. En Arizona deben revelar esa condición por escrito antes de firmar. Eso no convierte automáticamente el trato en estafa, pero necesitas entenderlo. Pregunta quién cerrará y revisa las obligaciones con tu agente o abogado. Si el comprador final no cumple, la venta puede complicarse. Una promesa de efectivo no es un cierre.
+Soy Josh Marquez, broker con veintiún años de experiencia ayudando a familias y agentes en el Valle.
+
+CTA: Si recibiste una oferta de contado, comenta CASA y revisemos qué preguntar.
+
+Caption: Una oferta de contado puede involucrar a un comprador mayorista que cede el contrato. Arizona exige revelar esa condición por escrito antes del acuerdo. Aclara quién cerrará y qué obligaciones existen. Comenta CASA.
+Hashtags: #VenderCasa #OfertasDeCompra #Arizona #HomePros
+
+Headline: Dinero o promesa
+Callouts: mayoristas, contrato
+Checklist: none
+Snap: Una promesa de efectivo no es un cierre.
+Background: frontyard.jpg
+Slam: En Arizona deben revelar = EN ARIZONA / *SE REVELA POR ESCRITO*
+Stamp: Si el comprador final no cumple = VENTA / EN RIESGO
+
+SCRIPT #110 | Audience: CONSUMER | Hook style: CHISTE
+Topic: Centros de datos y ruido cerca de viviendas
+Chip: LA NUBE
+Kicker: Tiene dirección
+Keyword: CASA
+
+Hook — spoken: La nube no flota: puede instalarse junto a tu casa y hacer ruido.
+       screen: La nube tiene / vecinos / *RUIDO*
+
+Body:
+Los centros de datos son edificios con equipos físicos, no magia digital. Phoenix estableció un proceso de permiso especial que evalúa impactos, incluido el ruido. Eso no significa que todos los proyectos sean iguales. Pregunta al municipio qué se autorizó cerca de la propiedad y qué condiciones debe cumplir. No decidas solamente por la palabra tecnología. Un vecino digital también puede afectar tu tranquilidad.
+Soy Josh Marquez, broker con veintiún años de experiencia ayudando a familias y agentes en el Valle.
+
+CTA: Si buscas casa cerca de un centro de datos, comenta CASA para orientarte.
+
+Caption: Los centros de datos tienen instalaciones físicas. Phoenix incorporó un proceso de permiso especial que evalúa impactos como el ruido. Consulta el expediente y las condiciones del proyecto específico. Comenta CASA.
+Hashtags: #CentrosDeDatos #PhoenixArizona #CompraInformada #HomePros
+
+Headline: Vecino digital
+Callouts: edificios, ruido
+Checklist: none
+Snap: Un vecino digital también puede afectar tu tranquilidad.
+Background: downtown.jpg
+Slam: proceso de permiso especial = PERMISO / *ESPECIAL*
+Stamp: No decidas solamente = PREGUNTA / PRIMERO
+
+SCRIPT #111 | Audience: CONSUMER | Hook style: WARNING
+Topic: Pagar tarjetas con deuda respaldada por la vivienda
+Chip: DEUDAS
+Kicker: Cambias el riesgo
+Keyword: CASA
+
+Hook — spoken: Cuidado: pagar tarjetas con tu hipoteca puede poner tu casa en juego.
+       screen: Bajas tarjetas / comprometes / tu casa / *CUIDADO*
+
+Body:
+Cambias el saldo de las tarjetas por otro préstamo, pero no desaparece la deuda. Ahora tu vivienda queda como garantía. Si incumples, podrías perderla. Compara plazo, cargos e intereses con un prestamista y un asesor de crédito. Si además vuelves a cargar las tarjetas, puedes terminar con ambos pagos. Una mensualidad menor tampoco asegura un costo total menor. Juntar deudas no corrige gastar de más.
+Soy Josh Marquez, broker con veintiún años de experiencia ayudando a familias y agentes en el Valle.
+
+CTA: Para entender qué implica usar tu casa para pagar deudas, comenta CASA.
+
+Caption: Usar un préstamo respaldado por tu vivienda para pagar tarjetas cambia el riesgo. Puedes tener costos adicionales y perder la casa si incumples. Compara el plazo y el costo total, no solo la mensualidad. Comenta CASA.
+Hashtags: #Deudas #Hipoteca #ProtegeTuCasa #HomePros
+
+Headline: Deuda con riesgo
+Callouts: saldo, vivienda
+Checklist: plazo, cargos, intereses
+Snap: Juntar deudas no corrige gastar de más.
+Background: openliving.jpg
+Versus: Cambias el saldo = Antes: deuda de tarjetas | Después: tu casa como garantía
+Stamp: Si incumples = PODRÍAS / PERDERLA
+
+SCRIPT #112 | Audience: CONSUMER | Hook style: MYTH
+Topic: Pasto artificial: ahorro de riego frente a calor
+Chip: EL PATIO
+Kicker: Verde no es fresco
+Keyword: CASA
+
+Hook — spoken: ¿Pasto artificial para refrescar tu patio? Ese verde puede salirte al revés.
+       screen: Pasto falso / ¿Patio fresco? / *MITO*
+
+Body:
+Ahorrar riego no es lo mismo que enfriar el patio. Tempe advierte que el pasto artificial puede calentarse tanto como el asfalto, especialmente bajo el sol. No manches, se ve jardín y se siente pavimento. Evalúa sombra, materiales y uso diario antes de instalarlo. También puede necesitar agua para limpieza o enfriamiento. Compara alternativas con un especialista en jardines del desierto. El color verde no baja la temperatura.
+Soy Josh Marquez, broker con veintiún años de experiencia ayudando a familias y agentes en el Valle.
+
+CTA: Si vas a renovar tu patio en Arizona, comenta CASA y comparemos criterios.
+
+Caption: El pasto artificial usa poca agua, pero puede calentarse como el asfalto y necesitar agua para limpiarlo o enfriarlo. Considera sombra y uso real del patio, no solo cómo se ve. Comenta CASA.
+Hashtags: #PatiosArizona #AhorroDeAgua #JardinesDelDesierto #HomePros
+
+Headline: Verde con calor
+Callouts: riego, asfalto
+Checklist: sombra, materiales, uso diario
+Snap: El color verde no baja la temperatura.
+Background: pool.jpg
+Slam: puede calentarse tanto como el asfalto = CALIENTE COMO / *ASFALTO*
+Stamp: No manches = ¡NO MANCHES!
+
+SCRIPT #113 | Audience: CONSUMER | Hook style: DRAMA
+Topic: Cartas de compradores y criterios para elegir una oferta
+Chip: LA CARTA
+Kicker: Emoción con límites
+Keyword: CASA
+
+Hook — spoken: Esa carta del comprador puede abrirte una bronca, no solamente el corazón.
+       screen: Carta bonita / decisión / *RIESGOSA*
+
+Body:
+Supón que llega una oferta con foto familiar. Te identificas y quieres elegirla por eso. Ahí está el riesgo: decidir por religión o situación familiar puede violar las leyes de vivienda justa. Evalúa precio, financiamiento y plazos con tu agente, no características personales protegidas. Si tienes dudas, consulta a un abogado antes de responder. Una historia conmovedora no demuestra que la operación te convenga. Compara ofertas, no historias familiares.
+Soy Josh Marquez, broker con veintiún años de experiencia ayudando a familias y agentes en el Valle.
+
+CTA: Si vas a vender, comenta CASA y revisemos criterios para evaluar ofertas.
+
+Caption: Las cartas personales pueden revelar características protegidas por las leyes de vivienda justa. Basa la decisión en criterios objetivos de la oferta y consulta tus dudas con profesionales. Comenta CASA.
+Hashtags: #VenderCasa #ViviendaJusta #OfertasDeCompra #HomePros
+
+Headline: Oferta sin sesgos
+Callouts: foto, riesgo
+Checklist: precio, financiamiento, plazos
+Snap: Compara ofertas, no historias familiares.
+Background: modelhome.jpg
+Slam: Ahí está el riesgo = AHÍ ESTÁ / *EL RIESGO*
+Stamp: puede violar las leyes de vivienda justa = VIVIENDA / JUSTA
+
+SCRIPT #114 | Audience: CONSUMER | Hook style: DICHO
+Topic: Terrenos: disponibilidad eléctrica no equivale a conexión
+Chip: SIN LUZ
+Kicker: El poste no basta
+Keyword: CASA
+
+Hook — spoken: Ese poste enfrente del terreno no significa que ya tienes luz.
+       screen: Poste enfrente / ¿Luz lista? / *DEPENDE*
+
+Body:
+Una carta de disponibilidad eléctrica no siempre garantiza conexión. La compañía puede pedir obras o derechos de paso, además de aportaciones para construir la infraestructura. Solicita por escrito capacidad, costos y plazos al proveedor para ese lote. No te quedes con lo que promete el anuncio. Tener cables cerca no significa que ya puedas prender un foco. Una conexión pendiente puede frenar toda la construcción.
+Soy Josh Marquez, broker con veintiún años de experiencia ayudando a familias y agentes en el Valle.
+
+CTA: Si estás viendo terrenos, comenta CASA y revisemos qué confirmar con el proveedor.
+
+Caption: Un poste cercano o una carta de disponibilidad no garantizan conexión eléctrica. El proyecto puede requerir obras, derechos de paso y pagos adicionales. Confirma las condiciones del lote con el proveedor. Comenta CASA.
+Hashtags: #TerrenosArizona #Construcción #ServiciosDelTerreno #HomePros
+
+Headline: Conectar cuesta
+Callouts: carta, conexión
+Checklist: capacidad, costos, plazos
+Snap: Una conexión pendiente puede frenar toda la construcción.
+Background: desert.jpg
+Versus: Una carta de disponibilidad = Carta: disponibilidad | Realidad: obras, derechos y pagos
+Stamp: Tener cables cerca = SIN LUZ / TODAVÍA
+
+SCRIPT #115 | Audience: CONSUMER | Hook style: PROVOCACIÓN
+Topic: Objetos que el vendedor quiere conservar
+Chip: SE QUEDA
+Kicker: Acuerda las salidas
+Keyword: CASA
+
+Hook — spoken: Quitar el candil después de firmar puede convertir tu mudanza en pleito.
+       screen: Te llevas / el candil / *¿PLEITO?*
+
+Body:
+Ese accesorio puede estar incluido en el contrato aunque para ti tenga valor sentimental. Una foto del anuncio no decide por sí sola qué se queda. Si deseas conservar algo, acuerda la exclusión por escrito antes de aceptar. Con tu agente, identifica lámparas, cortinas y equipos que podrían generar discusión. Quitarlos sin revisar lo firmado puede complicar la entrega. La nostalgia no modifica el contrato.
+Soy Josh Marquez, broker con veintiún años de experiencia ayudando a familias y agentes en el Valle.
+
+CTA: Si hay objetos que quieres conservar al vender, comenta CASA y aclaremos cuáles.
+
+Caption: Aclara por escrito qué objetos se incluyen o se excluyen de la venta. No retires accesorios sin revisar lo acordado con tu agente. El valor sentimental no cambia el contrato. Comenta CASA.
+Hashtags: #VenderCasa #Mudanza #VentaSinSorpresas #HomePros
+
+Headline: Lo que se queda
+Callouts: accesorio, contrato
+Checklist: lámparas, cortinas, equipos
+Snap: La nostalgia no modifica el contrato.
+Background: entry.jpg
+Slam: acuerda la exclusión por escrito = EXCLUSIÓN / *POR ESCRITO*
+Stamp: Quitarlos sin revisar = ¡ALTO!
+
+SCRIPT #116 | Audience: CONSUMER | Hook style: NADIE TE DICE
+Topic: Valor de venta frente al costo de reconstrucción
+Chip: COBERTURA
+Kicker: Venta no es costo
+Keyword: CASA
+
+Hook — spoken: Nadie te dice esto: tu casa puede valer menos y costar más reconstruirla.
+       screen: ¿Vale menos? / Reconstruir / puede costar / *MÁS*
+
+Body:
+Vender tu casa y reconstruirla son cuentas distintas. El precio del mercado no dicta cuánto cuestan los materiales y la mano de obra. Reducir la cobertura porque bajó el valor de venta puede dejarte corto después de un incendio. Pide a tu aseguradora revisar cuánto costaría reconstruir y qué límites tiene tu póliza. No ajustes esa protección siguiendo solamente un estimado de internet. El mercado no paga la reconstrucción.
+Soy Josh Marquez, broker con veintiún años de experiencia ayudando a familias y agentes en el Valle.
+
+CTA: Si estás revisando tu póliza de vivienda, comenta CASA para conocer qué preguntar.
+
+Caption: El valor de venta y el costo de reconstrucción no son lo mismo. Revisa los límites de tu póliza con tu aseguradora; reducir cobertura por una baja del mercado puede dejarte desprotegido. Comenta CASA.
+Hashtags: #ProtegeTuCasa #CoberturaDeVivienda #PropietariosArizona #HomePros
+
+Headline: Valor y protección
+Callouts: precio, materiales
+Checklist: none
+Snap: El mercado no paga la reconstrucción.
+Background: construction.jpg
+Versus: Vender tu casa y reconstruirla = Venta: precio del mercado | Reconstruir: materiales y mano de obra
+Stamp: puede dejarte corto = TE QUEDAS / CORTO
+
+SCRIPT #117 | Audience: CONSUMER | Hook style: WARNING
+Topic: Estafas de renta que incluyen visitas a la propiedad
+Chip: LA VISITA
+Kicker: Entrar no es prueba
+Keyword: CASA
+
+Hook — spoken: Hasta una visita a la casa puede ser parte de la estafa.
+       screen: Entraste / a la casa / *¿ESTAFA?*
+
+Body:
+Pueden copiar un anuncio real y facilitarte un recorrido sin acompañante para parecer legítimos. Los estafadores también usan propiedades que sí existen. Estar dentro no demuestra que puedan rentártela. Busca al propietario en registros públicos y confirma quién está autorizado con la administración usando un contacto independiente. No entregues dinero ni documentos sensibles sin verificar: podrías perder dinero o sufrir robo de identidad. La puerta abierta no demuestra un trato legítimo.
+Soy Josh Marquez, broker con veintiún años de experiencia ayudando a familias y agentes en el Valle.
+
+CTA: Si encontraste una renta que te interesa, comenta CASA y revisemos señales de alerta.
+
+Caption: Una visita no confirma que quien cobra esté autorizado para rentar la vivienda. Verifica al propietario o la administración por medios independientes antes de entregar dinero o datos sensibles. Comenta CASA.
+Hashtags: #RentaSegura #FraudesInmobiliarios #ProtegeTuDinero #HomePros
+
+Headline: Visita sin prueba
+Callouts: anuncio, estafadores
+Checklist: none
+Snap: La puerta abierta no demuestra un trato legítimo.
+Background: emptyhome.jpg
+Slam: Estar dentro no demuestra = ENTRAR / *NO ES PRUEBA*
+Stamp: No entregues dinero = NO PAGUES / SIN VERIFICAR
+
+SCRIPT #118 | Audience: CONSUMER | Hook style: CHISTE
+Topic: La licencia del contratista debe cubrir el trabajo
+Chip: LICENCIA
+Kicker: No sirve para todo
+Keyword: CASA
+
+Hook — spoken: El contratista trae licencia, no poderes mágicos para hacer cualquier trabajo.
+       screen: Trae licencia / ¿Para todo? / *NO*
+
+Body:
+Un número pintado en la troca no basta. La autorización tiene un alcance, y no todas las clasificaciones permiten lo mismo. En el registro estatal verifica nombre, vigencia y especialidad; confirma además que quien te vende el trabajo representa a esa empresa. Si algo no coincide, acláralo con la autoridad antes de contratar. Una licencia ajena o inadecuada puede complicar tus reclamaciones. La licencia se verifica, no se presume.
+Soy Josh Marquez, broker con veintiún años de experiencia ayudando a familias y agentes en el Valle.
+
+CTA: Si vas a contratar una obra en Arizona, comenta CASA para conocer qué verificar.
+
+Caption: Verifica que la licencia esté vigente, corresponda a la empresa y permita el trabajo contratado. Confirma también que quien negocia contigo represente a esa empresa. Comenta CASA.
+Hashtags: #ContratistasArizona #Construcción #RemodelaciónResponsable #HomePros
+
+Headline: Licencia correcta
+Callouts: troca, alcance
+Checklist: nombre, vigencia, especialidad
+Snap: La licencia se verifica, no se presume.
+Background: construction-b.jpg
+Slam: Un número pintado en la troca = ¿UN NÚMERO / EN LA *TROCA*?
+Stamp: Una licencia ajena o inadecuada = RECLAMOS / EN RIESGO
+
+SCRIPT #119 | Audience: CONSUMER | Hook style: MYTH
+Topic: Renta con opción a compra y pagos que pueden perderse
+Chip: RENTAR
+Kicker: No eres dueño aún
+Keyword: CASA
+
+Hook — spoken: Rentar para comprar no garantiza casa; hasta tus pagos extra pueden perderse.
+       screen: Rentas hoy / ¿Dueño mañana? / *DEPENDE*
+
+Body:
+En una renta con opción a compra, pagar durante años no sustituye completar la compra. El contrato puede exigir dinero inicial y pagos adicionales que podrías perder si no compras. Además, quizá necesites calificar para una hipoteca al final. Pide a un abogado revisar precio, vencimiento y reembolsos, y consulta el financiamiento con un prestamista. Pagar por la posibilidad no te entrega la propiedad.
+Soy Josh Marquez, broker con veintiún años de experiencia ayudando a familias y agentes en el Valle.
+
+CTA: Si te ofrecen rentar para comprar, comenta CASA y revisemos qué debes preguntar.
+
+Caption: La renta con opción a compra tiene condiciones. Algunos pagos pueden perderse y quizá necesites financiamiento para completar la compra. Revisa el contrato con un abogado y el préstamo con un prestamista. Comenta CASA.
+Hashtags: #RentaConOpción #CompraInformada #CasaPropia #HomePros
+
+Headline: Renta no es compra
+Callouts: años, contrato
+Checklist: precio, vencimiento, reembolsos
+Snap: Pagar por la posibilidad no te entrega la propiedad.
+Background: culdesac.jpg
+Slam: calificar para una hipoteca = ¿CALIFICAS / *AL FINAL*?
+Stamp: podrías perder si no compras = PAGOS / PERDIDOS
