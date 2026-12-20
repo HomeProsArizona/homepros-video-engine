@@ -63,6 +63,14 @@ export function parseScript(text) {
   job.callouts = get(/Callouts:\s*([^\n]+)/i)?.split(',').map(x => x.trim()).filter(Boolean);
   job.checklist = get(/Checklist:\s*([^\n]+)/i)?.split(',').map(x => x.trim()).filter(Boolean);
   job.snap = get(/Snap:\s*([^\n]+)/i);
+  // Optional pops (on top of everything, may cover the face), each "spoken phrase = text":
+  //   Slam: full-screen keyword (*word* = gold box, / = new line) · Stamp: red stamp · Versus: "A: line | B: line" cards
+  const pops = re => [...t.matchAll(re)].map(m => m[1].split('=')).filter(x => x.length >= 2).map(([ph, ...t]) => ({ phrase: ph.trim(), text: t.join('=').trim() }));
+  job.slams = pops(/^Slam:\s*([^\n]+)/gim);
+  job.stamps = pops(/^Stamp:\s*([^\n]+)/gim);
+  job.versus = pops(/^Versus:\s*([^\n]+)/gim);
+  // Optional music bed under the body: a file in assets/music, "on" (rotate by script number) or "off". MUSIC=1 turns it on for every job.
+  job.music = get(/Music:\s*([^\n]+)/i);
   // Optional: background plate for the body (file in assets/backgrounds/). Unset = rotate through the set by script number.
   job.bg = get(/Background:\s*([^\n]+)/i);
   // Optional: ZOOMS=multi adds 2 punch-ins on short sentences besides the Snap line
@@ -375,6 +383,9 @@ async function runOne(raw, submitOnly = false) {
   const fontsdir = path.join(ROOT, 'fonts');
   const blurIn = makeBlurMask(work, bodyLen);
   const fx = env.FX === '1' ? await buildFx(job, bodyLen, work) : null;
+  const pops = fx ? await buildPops(job, bodyLen, work) : null;
+  const music = pickMusic(job);
+  if (music) log('music', path.basename(music));
   const idx = 2 + (blurIn.length ? 1 : 0);
   // One version per video: ZOOMS=multi (production default) = Snap + 2 extra punch-ins; otherwise the Snap punch-in only
   const zmode = (job.zooms || env.ZOOMS || '').toLowerCase();
@@ -384,7 +395,7 @@ async function runOne(raw, submitOnly = false) {
   for (const [tag, zooms] of versions) {
     const extra = [];
     let base = `[0:v]scale=${W}:${H}:force_original_aspect_ratio=increase,crop=${W}:${H},fps=${FPS},setsar=1`;
-    const sfx = fx ? fx.sfxFor(zooms, tag) : null;
+    const sfx = fx ? fx.sfxFor(zooms, tag, pops?.sfx || []) : null;
     if (fx) {
       // GREEN mode: key the avatar off its green background, then stack background photo -> back effects -> avatar
       extra.push('-loop', '1', '-t', (bodyLen + 1).toFixed(2), '-i', bg, '-i', fx.back, '-i', fx.front || fx.back);
@@ -395,8 +406,20 @@ async function runOne(raw, submitOnly = false) {
         `[bgx][fg]overlay=0:0:shortest=1${grain()}`;
     }
     const front = fx?.front ? `[o0];[${idx + 2}:v]setpts=PTS-STARTPTS+${fx.frontStart.toFixed(3)}/TB[fr];[o0][fr]overlay=0:0:eof_action=pass` : '';
+    // extra inputs after the effects track: pops layer, then music
+    let next = idx + 3 + (sfx ? 1 : 0), popIn = null, musIn = null;
+    if (pops) { extra.push('-i', pops.file); popIn = next++; }
+    if (music) { extra.push('-stream_loop', '-1', '-i', music); musIn = next++; }
+    const popF = pops ? `[o1];[${popIn}:v]setpts=PTS-STARTPTS+${pops.start.toFixed(3)}/TB[pp];[o1][pp]overlay=0:0:eof_action=pass` : '';
+    // audio: voice (+ effects) (+ music ducked under the voice, very low)
+    const mv = Number(env.MUSIC_VOL || 0.14);
+    const aVoice = `[0:a]aresample=48000,aformat=channel_layouts=stereo${music ? ',asplit=2[va][vk]' : '[va]'}`;
+    const aSfx = sfx ? `;[${idx + 3}:a]aresample=48000,aformat=channel_layouts=stereo[sa]` : '';
+    const aMus = music ? `;[${musIn}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:${bodyLen.toFixed(2)},volume=${mv},afade=t=in:d=0.8,afade=t=out:st=${Math.max(0, bodyLen - 1.2).toFixed(2)}:d=1.2[m0];[m0][vk]sidechaincompress=threshold=0.02:ratio=5:attack=20:release=400[mu]` : '';
+    const parts = ['[va]', sfx ? '[sa]' : '', music ? '[mu]' : ''].filter(Boolean);
+    const audio = `${aVoice}${aSfx}${aMus};${parts.join('')}${parts.length > 1 ? `amix=inputs=${parts.length}:duration=first:normalize=0` : 'anull'}[a]`;
     run('ffmpeg', ['-y', '-loglevel', 'error', '-i', clip.body, '-i', path.join(work, 'card.png'), ...blurIn, ...extra, '-filter_complex',
-      `${base}${blurFilter()}${fx ? snapFilter(zooms) : motionFilter(job.body, bodyLen)}[v];[v][1:v]overlay=0:0,ass=${path.join(work, 'cap.ass')}:fontsdir=${fontsdir}${front}[o];[0:a]aresample=48000,aformat=channel_layouts=stereo${sfx ? `[va];[${idx + 3}:a]aresample=48000,aformat=channel_layouts=stereo[sa];[va][sa]amix=inputs=2:duration=first:normalize=0` : ''}[a]`,
+      `${base}${blurFilter()}${fx ? snapFilter(zooms) : motionFilter(job.body, bodyLen)}[v];[v][1:v]overlay=0:0,ass=${path.join(work, 'cap.ass')}:fontsdir=${fontsdir}${fx?.front ? front : ''}${pops ? (fx?.front ? popF : popF.replace('[o1]', '[o0]').replace('[o1][pp]', '[o0][pp]')) : ''}[o];${audio}`,
       '-map', '[o]', '-map', '[a]', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '19', '-preset', 'veryfast', '-c:a', 'aac', '-b:a', '160k', path.join(work, `seg-body${tag}.mp4`)]);
   }
   const ctaLen = dur(clip.cta), endLen = Math.max(3.6, ctaLen + 1.0);
@@ -573,8 +596,8 @@ async function buildFx(job, bodyLen, work) {
   const zoomsB = [...zoomsA, ...extraZooms(job.body, bodyLen, zoomsA, items)];
   // sound: whoosh on the headline, pop per callout, alternating soft click/pop per checklist item,
   // short riser into a bass hit on the Snap line, whoosh on each extra punch-in
-  const sfxFor = (zooms, tag) => {
-    const ev = [];
+  const sfxFor = (zooms, tag, more = []) => {
+    const ev = [...more];
     if (job.headline) ev.push({ name: 'whoosh-short', t: 0.35, vol: 0.35 });
     let k = 0;
     for (const x of items) ev.push(x.kind === 'call' ? { name: 'pop', t: x.t + 0.25, vol: 0.4 } : { name: k++ % 2 ? 'pop' : 'click-soft', t: x.t + 0.22, vol: 0.45 });
@@ -593,6 +616,46 @@ async function buildFx(job, bodyLen, work) {
   await renderAlpha(fill('fx-front.html', { EXTRA: FULL ? '.calls{top:1180px}.checks{top:1180px;right:44px}' : '', CALLS: html('call', endCall), CHECKS: html('check', endCheck) }), seconds, front, work);
   log('fx', `${items.length} item(s) from ${s0.toFixed(1)}s`, snap ? `snap ${snap.map(x => x.toFixed(1)).join('-')}` : '');
   return { back, front, frontStart: s0, snap, zoomsA, zoomsB, sfxFor };
+}
+// Pops: slam / stamp / versus moments on top of everything, timed to their spoken line (they may cover the face).
+async function buildPops(job, bodyLen, work) {
+  const T = ph => phraseTime(job.body, ph, bodyLen);
+  const items = [];
+  const rich = x => esc(x).replace(/\s*\/\s*/g, '\n').replace(/\*([^*]+)\*/g, '<b>$1</b>').replace(/\n/g, '<br>');
+  for (const p of job.slams || []) { const t = T(p.phrase); if (t != null) items.push({ kind: 'slam', t, len: 1.5, text: p.text }); else log('pop phrase not in body:', p.phrase); }
+  for (const p of job.stamps || []) { const t = T(p.phrase); if (t != null) items.push({ kind: 'stamp', t, len: 1.6, text: p.text }); else log('pop phrase not in body:', p.phrase); }
+  for (const p of job.versus || []) { const t = T(p.phrase); if (t != null) items.push({ kind: 'vs', t, len: 4.4, text: p.text }); else log('pop phrase not in body:', p.phrase); }
+  if (!items.length) return null;
+  for (const x of items) x.t = Math.max(0.2, Math.min(x.t, bodyLen - x.len - 0.2));
+  const s0 = Math.max(0, Math.min(...items.map(x => x.t)) - 0.2);
+  const end = Math.min(bodyLen, Math.max(...items.map(x => x.t + x.len)) + 0.4);
+  const ms = v => ((v - s0) * 1000).toFixed(0) + 'ms';
+  const html = items.map(x => {
+    const v = `--in:${ms(x.t)};--in2:${ms(x.t + 0.5)};--out:${ms(x.t + x.len - 0.25)}`;
+    if (x.kind === 'slam') return `<div class="pop slam" style="${v}"><div class="t">${rich(x.text)}</div></div>`;
+    if (x.kind === 'stamp') return `<div class="pop stamp" style="${v}"><span>${rich(x.text)}</span></div>`;
+    const [a, b] = x.text.split('|').map(s => s.trim()), card = (c, k, s) => { const [h, ...d] = s.split(':'); return `<div class="c ${c}"><div class="k">${k}</div><div><h3>${esc(h.trim())}</h3><p>${esc(d.join(':').trim())}</p></div></div>`; };
+    return `<div class="pop vs" style="${v}">${card('c1', 'A', a || '')}<div class="mid">VS</div>${card('c2', 'B', b || '')}</div>`;
+  }).join('');
+  const out = path.join(work, 'fx-pop.mov');
+  await renderAlpha(fill('fx-pop.html', { POPS: html }), end - s0, out, work);
+  // sound for each pop (added to the body's effects track)
+  const sfx = [];
+  for (const x of items) {
+    if (x.kind === 'slam') sfx.push({ name: 'whoosh-short', t: x.t - 0.05, vol: 0.4 }, { name: 'impact-bass-2', t: x.t + 0.1, vol: 0.45 });
+    if (x.kind === 'stamp') sfx.push({ name: 'impact-bass-1', t: x.t + 0.08, vol: 0.5 });
+    if (x.kind === 'vs') sfx.push({ name: 'whoosh', t: x.t, vol: 0.3 }, { name: 'pop', t: x.t + 0.55, vol: 0.4 });
+  }
+  log('pops', items.map(x => `${x.kind}@${x.t.toFixed(1)}`).join(' '));
+  return { file: out, start: s0, sfx, spans: items.map(x => [x.t, x.t + x.len]) };
+}
+const MUSIC_DIR = path.join(ROOT, 'assets', 'music');
+function pickMusic(job) {
+  const m = (job.music || '').trim();
+  if (/^off$/i.test(m) || (!m && env.MUSIC !== '1')) return null;
+  const all = fs.existsSync(MUSIC_DIR) ? fs.readdirSync(MUSIC_DIR).filter(f => /\.(mp3|m4a|wav)$/i.test(f)).sort() : [];
+  if (m && !/^on$/i.test(m) && fs.existsSync(path.join(MUSIC_DIR, path.basename(m)))) return path.join(MUSIC_DIR, path.basename(m));
+  return all.length ? path.join(MUSIC_DIR, all[Number(job.number || 0) % all.length]) : null;
 }
 // 2 extra punch-ins (+8%) on the shortest sentences, at least 4s away from the Snap line and from each other,
 // and not in the same second as a callout/checklist pop.

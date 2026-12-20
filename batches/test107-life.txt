@@ -1,0 +1,27 @@
+SCRIPT #107 | Audience: CONSUMER | Hook style: PROVOCACIÓN
+Topic: Casa modular y manufacturada: normas distintas. Census.gov
+Chip: DE FÁBRICA
+Kicker: No son lo mismo
+Keyword: CASA
+
+Hook — spoken: Prefabricada no significa lo mismo en todos los anuncios de casas.
+       screen: Dicen / prefabricada / *¿CUÁL?*
+
+Body:
+Una casa modular y una manufacturada pueden salir de fábrica, pero siguen normas distintas. La modular está sujeta a códigos estatales y locales; la manufacturada, a estándares federales de vivienda. Pide la clasificación por escrito. Después consulta instalación, permisos y conexiones con las autoridades correspondientes. No todas las opciones funcionan igual en cualquier lote. Elegir sin confirmar puede atrasar tu proyecto. Prefabricada es una descripción, no toda la respuesta.
+Soy Josh Marquez, broker con veintiún años de experiencia ayudando a familias y agentes en el Valle.
+
+CTA: Para distinguir qué casa te están ofreciendo, comenta CASA antes de contratar.
+
+Caption: Modular y manufacturada no son categorías idénticas. Se rigen por normas distintas. Pide la clasificación y confirma los requisitos de instalación antes de contratar. Comenta CASA.
+Hashtags: #CasasModulares #Construcción #CompraInformada #HomePros
+
+Headline: Fábrica no es todo
+Callouts: modular, normas
+Checklist: instalación, permisos, conexiones
+Snap: Prefabricada es una descripción, no toda la respuesta.
+Background: patio.jpg
+Versus: La modular está sujeta = Modular: códigos estatales y locales | Manufacturada: estándares federales
+Slam: Pide la clasificación por escrito = PIDE LA CLASIFICACIÓN / *POR ESCRITO*
+Stamp: Elegir sin confirmar = CONFIRMA / PRIMERO
+Music: bed-01.mp3
