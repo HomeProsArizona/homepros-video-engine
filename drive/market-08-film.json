@@ -4,7 +4,7 @@
   "name": "phoenix-gilbert-balanced",
   "style": "swiss-motion",
   "day": "2026-12-27",
-  "status": "queued",
+  "status": "scheduled",
   "queued_at": "2026-12-20T17:49:28Z",
   "warned": false,
   "versions": {
@@ -22,5 +22,10 @@
     }
   },
   "drive_folder": "https://drive.google.com/drive/folders/1rExqlNDnRYSuwXNk5OoKOgJlEq1bq1_k",
-  "opusclip_upload_folder": "https://drive.google.com/drive/folders/1lHVY14LzQ3aPjY0ES2ABexoPcVBznRdZ"
+  "opusclip_upload_folder": "https://drive.google.com/drive/folders/1lHVY14LzQ3aPjY0ES2ABexoPcVBznRdZ",
+  "scheduled_at": "2026-12-21T17:50:00Z",
+  "approval_links": {
+    "ES+END": "https://clip.opus.pro/agent-approvals#v2.7n5r0LsyTku33iJkWSGtxA,v2.peLffmSeaRxF2sIXf0PVHw,v2.MRhXSf-nDSbETeKkhHLfqg,v2.KwCtpl1ioKKPRpMlMM0pyg,v2.g0GuhnHCkVLnb1_DNoDx5Q,v2.Dha3vEh8UMSmjUzs8vpr8Q,v2.KLA59UB1iOQDTzDBT7Bfvw,v2.xjeXBTtgqflhJsPOLIatHg,v2.6_d3HKturtojV9_9MwjBeQ,v2.7Q3tPAnxpgacckqTHVBQzw,v2.Rw9-qMnS_eZBKNfv8zDi5Q,v2._sNNclFJ4hJjkHeSrUY-3g,v2.62dvHcK77YVBRcf3Yic3Vg,v2.lKKXLrB3dH4KcPu5cNgNBQ,v2.dWFqvGTR_QBpzg6AdJBuBQ,v2.MDwqmNjBZEz4V4CwxVIlzQ",
+    "ENJ": "https://clip.opus.pro/agent-approvals#v2.wml8EXXyjn4LREwgQMeRww,v2.Tbp1-lE8Z5w8tNWivjE0sw,v2.xD5BCNgN0nL9psG8fOM93g,v2.qBbiH7-1P3kNvS7gVf-XcQ,v2.snc1A_onb9I6uA7ZiJTYBQ,v2.AWHkOfB92by0FQ3DG4hc0A,v2.KHxoQ-8VlaA0xvE7kqraHw,v2.beGIwUI2Xd1rQAtMiAWToA"
+  }
 }
