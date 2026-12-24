@@ -4,7 +4,7 @@
   "name": "arizona-growth-slowest",
   "style": "halftone-dossier",
   "day": "2026-12-30",
-  "status": "queued",
+  "status": "scheduled",
   "queued_at": "2026-12-23T17:55:12Z",
   "warned": false,
   "versions": {
@@ -22,5 +22,6 @@
     }
   },
   "drive_folder": "https://drive.google.com/drive/folders/10lMS6D1rC_wY12M9U04QdySkFnwETCvI",
-  "opusclip_upload_folder": "https://drive.google.com/drive/folders/1HAn-LbD9_-9ciBqU88tGo-9beVoGvUcp"
+  "opusclip_upload_folder": "https://drive.google.com/drive/folders/1HAn-LbD9_-9ciBqU88tGo-9beVoGvUcp",
+  "scheduled_at": "2026-12-24T17:41:47Z"
 }
