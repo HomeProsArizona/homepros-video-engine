@@ -1,0 +1,174 @@
+SCRIPT #125 | Audience: CONSUMER | Hook style: DICHO
+Topic: Comprar por presión de otras personas
+Chip: SIN PRISA
+Kicker: Tú vas a pagar
+Keyword: LISTA
+Tag: ARCHIVE
+
+Hook — spoken: Del dicho al hecho hay mucho trecho, especialmente cuando compras casa en Surprise.
+       screen: ¿Todos opinan? / ¿Quién paga? / *TÚ*
+
+Body:
+Tu compadre dice que compres grande. Tu primo dice que busques algo nuevo. Y todos tienen una opinión sobre dónde deberías vivir. Pero cuando lleguen los gastos, tú vas a responder por ellos. Empieza por definir tu presupuesto, las recámaras y la ubicación que necesitas. Considera también el mantenimiento de la propiedad. Escuchar consejos está bien, siempre que la decisión final tenga sentido para tu bolsillo.
+Soy Josh Marquez, broker con veintiún años de experiencia ayudando a familias y agentes en el Valle.
+
+CTA: Para buscar según tus necesidades, comenta LISTA y te mando opciones de propiedades.
+
+Caption: Compra pensando en tus necesidades y posibilidades económicas, no en impresionar a otras personas. Comenta LISTA.
+Hashtags: #SurpriseArizona #CompraConCalma #TuPrimeraCasa #HomePros
+
+Headline: Tú pagas la casa
+Callouts: compadre, opinión, gastos
+Checklist: presupuesto, recámaras, ubicación
+Snap: la decisión final tenga sentido para tu bolsillo.
+Background: park.jpg
+Slam: tú vas a responder por ellos = TÚ VAS A / *PAGAR*
+Stamp: Considera también el mantenimiento = OJO: / MANTENIMIENTO
+
+Word count: hook 13 / body 83 / CTA 13
+
+SCRIPT #126 | Audience: CONSUMER | Hook style: MYTH
+Topic: Creer que todas las ayudas para enganche son regalos
+Chip: MITO
+Kicker: Lee las condiciones
+Keyword: LLAVES
+Tag: PROFILE
+
+Hook — spoken: ¿Crees que toda ayuda para comprar casa en Tolleson es dinero regalado?
+       screen: Ayuda para / comprar casa / *¿REGALADA?*
+
+Body:
+Existen programas que pueden ayudarte con el enganche, pero sus condiciones varían. Algunos funcionan como un segundo préstamo. Otros pueden perdonar la deuda si cumples determinados requisitos. Antes de aceptar, pregunta por los intereses, los plazos y las restricciones. Averigua qué sucede si vendes o refinancias la propiedad. Pídele al prestamista que te explique todo por escrito. Entender las condiciones hoy puede evitarte dolores de cabeza mañana.
+Soy Josh Marquez, broker con veintiún años de experiencia ayudando a familias y agentes en el Valle.
+
+CTA: Para conocer cómo funcionan estas ayudas, comenta LLAVES y revisamos tus posibles opciones.
+
+Caption: No todos los programas de asistencia para el enganche funcionan igual. Conoce sus condiciones, requisitos y posibles obligaciones antes de aceptar. Sujeto a calificación. Comenta LLAVES.
+Hashtags: #AyudaDeEnganche #Tolleson #PrimeraCasa #HomePros
+
+Headline: Ayuda con letras
+Callouts: enganche, préstamo, deuda
+Checklist: intereses, plazos, restricciones
+Snap: puede evitarte dolores de cabeza mañana.
+Background: frontyard-b.jpg
+Versus: Algunos funcionan como un segundo préstamo = Unos: segundo préstamo | Otros: deuda perdonada con requisitos
+Stamp: te explique todo por escrito = TODO / POR ESCRITO
+
+Word count: hook 12 / body 85 / CTA 13
+
+SCRIPT #127 | Audience: CONSUMER | Hook style: PROVOCACIÓN
+Topic: AI-Broker — Comparables que distorsionan el precio
+Chip: TECNOLOGÍA
+Kicker: Compra con datos
+Keyword: PRECIO
+Tag: PROFILE
+
+Hook — spoken: Dos casas en Phoenix pueden parecer iguales y tener valores completamente diferentes.
+       screen: Dos casas / mismo tamaño / *DISTINTO*
+
+Body:
+Supongamos que quieres comprar una propiedad y cerca se vendió otra completamente remodelada. Usar esa venta sin analizar las diferencias podría darte una idea equivocada del precio. Yo utilizo inteligencia artificial para revisar datos actualizados de propiedades y detectar comparaciones débiles. Analizamos el tamaño, la condición y las ventas cerradas. Después reviso los resultados personalmente. El análisis orienta nuestra negociación, aunque no sustituye un avalúo. Cada detalle cuenta cuando negocias.
+Soy Josh Marquez, broker con veintiún años de experiencia ayudando a familias y agentes en el Valle.
+
+CTA: Si tienes una propiedad en mente, comenta PRECIO y analizamos sus comparables.
+
+Caption: Dos propiedades cercanas pueden tener valores distintos. Utilizo inteligencia artificial y experiencia profesional para analizar comparables y orientar tu oferta. Comenta PRECIO.
+Hashtags: #InteligenciaArtificial #CompraInteligente #Phoenix #HomePros
+
+Headline: ¿Cuánto vale?
+Callouts: remodelada, precio
+Checklist: tamaño, condición, ventas cerradas
+Snap: Cada detalle cuenta cuando negocias.
+Background: entry-b.jpg
+Versus: Usar esa venta sin analizar = Tu casa: original | Comparable: remodelada
+Stamp: no sustituye un avalúo = NO ES / UN AVALÚO
+
+Word count: hook 12 / body 90 / CTA 12
+
+SCRIPT #128 | Audience: CONSUMER | Hook style: WARNING
+Topic: AI-Broker — Detectar problemas en una inspección extensa
+Chip: INSPECCIÓN
+Kicker: Antes de firmar
+Keyword: LLAVES
+Tag: PROFILE
+
+Hook — spoken: Cuarenta páginas de inspección en Avondale pueden esconder algo que te salga caro.
+       screen: 40 páginas / ¿Qué se te / *ESCAPÓ?*
+
+Body:
+Te llega un reporte lleno de fotografías, observaciones y términos que nunca habías escuchado. Entre tantos detalles, podrías pasar por alto algo importante. Aquí uso inteligencia artificial para organizar los hallazgos y preparar solicitudes de reparación. Podemos revisar problemas eléctricos, daños por agua y riesgos de seguridad. Luego yo reviso cada punto con las recomendaciones del inspector. La tecnología ayuda, pero no reemplaza el ojo humano. Pregunta antes de aceptar.
+Soy Josh Marquez, broker con veintiún años de experiencia ayudando a familias y agentes en el Valle.
+
+CTA: Para conocer cómo revisamos una inspección, comenta LLAVES y te explico el proceso.
+
+Caption: Utilizo inteligencia artificial para organizar los hallazgos de las inspecciones y revisar posibles solicitudes de reparación. La revisión profesional sigue siendo indispensable. Comenta LLAVES.
+Hashtags: #InspeccionDeCasa #InteligenciaArtificial #Avondale #HomePros
+
+Headline: Lo que no viste
+Callouts: fotografías, hallazgos, reparación
+Checklist: eléctricos, agua, seguridad
+Snap: Pregunta antes de aceptar.
+Background: emptyhome.jpg
+Slam: pasar por alto algo importante = ¿QUÉ SE TE / *PASÓ*?
+Stamp: no reemplaza el ojo humano = OJO / HUMANO
+
+Word count: hook 13 / body 90 / CTA 13
+
+SCRIPT #129 | Audience: CONSUMER | Hook style: NADIE TE DICE
+Topic: AI-Broker — Entender el precio de una oferta en español
+Chip: EN ESPAÑOL
+Kicker: Entiende tu compra
+Keyword: PRECIO
+Tag: ARCHIVE
+
+Hook — spoken: Pocos compradores en Glendale reciben una explicación clara del precio antes de ofrecer.
+       screen: Antes de / ofrecer / *ENTIENDE*
+
+Body:
+Encuentras una casa y te llueven números que nadie te explica. Por eso preparo reportes de propiedades en español con inteligencia artificial, usando datos actualizados del mercado. Podemos revisar ventas recientes, diferencias y rangos de oferta. Después te explico por qué ciertas propiedades sirven como referencia y otras no. Tú decides cuánto ofrecer, conociendo los riesgos. Tu dinero merece una explicación que realmente entiendas.
+Soy Josh Marquez, broker con veintiún años de experiencia ayudando a familias y agentes en el Valle.
+
+CTA: Si encontraste una propiedad, comenta PRECIO y revisamos cómo evaluar tu oferta.
+
+Caption: Entiende los números antes de presentar una oferta. Combino inteligencia artificial y experiencia profesional para explicarte el análisis de una propiedad en español. Comenta PRECIO.
+Hashtags: #BienesRaicesEnEspañol #InteligenciaArtificial #Glendale #HomePros
+
+Headline: Entiende tu oferta
+Callouts: números, reportes, mercado
+Checklist: ventas recientes, diferencias, rangos de oferta
+Snap: Tu dinero merece una explicación que realmente entiendas.
+Background: openliving.jpg
+Slam: Tú decides cuánto ofrecer = TÚ / *DECIDES*
+Stamp: conociendo los riesgos = RIESGOS / CLAROS
+
+Word count: hook 13 / body 85 / CTA 12
+
+SCRIPT #130 | Audience: CONSUMER | Hook style: DRAMA
+Topic: AI-Broker — Comprar pensando en construir una casita
+Chip: CASITAS
+Kicker: Antes de comprar
+Keyword: LISTA
+Tag: PROFILE
+
+Hook — spoken: Encontraste terreno para dos viviendas en Phoenix, pero ¿realmente puedes construir la segunda?
+       screen: Dos viviendas / un terreno / *¿SE PUEDE?*
+
+Body:
+Imagínate comprar una propiedad pensando en construir una casita para tus papás. Después descubres que existen restricciones que no habías considerado. Con inteligencia artificial y herramientas de análisis revisamos información pública de la propiedad. Consultamos el terreno, la vivienda principal y las reglas locales. Eso nos permite identificar posibles limitaciones antes de comprar. Pero debes confirmar la viabilidad directamente con la ciudad. Mejor investigar primero que lamentarlo después.
+Soy Josh Marquez, broker con veintiún años de experiencia ayudando a familias y agentes en el Valle.
+
+CTA: Si buscas espacio para una casita, comenta LISTA y revisamos posibles propiedades.
+
+Caption: ¿Quieres comprar una propiedad para construir una casita adicional? Revisamos información pública y posibles restricciones. La viabilidad debe confirmarse con la ciudad. Comenta LISTA.
+Hashtags: #CasitasArizona #InteligenciaArtificial #Phoenix #HomePros
+
+Headline: ¿Cabe otra casa?
+Callouts: casita, papás
+Checklist: terreno, vivienda, reglas locales
+Snap: Mejor investigar primero que lamentarlo después.
+Background: desert-b.jpg
+Slam: existen restricciones = HAY / *RESTRICCIONES*
+Stamp: confirmar la viabilidad directamente con la ciudad = CONFIRMA / CON LA CIUDAD
+
+Word count: hook 13 / body 86 / CTA 12
+
