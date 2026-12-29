@@ -97,8 +97,9 @@ function validate(job) {
 }
 const plain = s => s.replace(/\*/g, '');
 // Words the Spanish voice would spell letter by letter. Spoken text only; captions and screen keep the original.
-export const PRONOUNCE = { BINSR: 'binser' };
-const speakable = s => plain(s).replace(/\b[A-ZÁÉÍÓÚÑ]{2,}\b/g, w => PRONOUNCE[w] ?? w);
+// ITIN is said the Spanish way, "í-tin" (any case: ITIN, Itin, itin).
+export const PRONOUNCE = { BINSR: 'binser', ITIN: 'ítin' };
+const speakable = s => plain(s).replace(/\b[A-ZÁÉÍÓÚÑ]{2,}\b/g, w => PRONOUNCE[w] ?? w).replace(/(^|[^\p{L}])itin(?![\p{L}])/giu, '$1ítin');
 // Acronyms the voice would spell out: any ALL-CAPS word of 2+ letters that is not the CTA keyword and not in PRONOUNCE.
 const acronyms = (s, keyword) => [...new Set((plain(s).match(/\b[A-ZÁÉÍÓÚÑ]{2,}\b/g) || []).filter(w => w !== keyword && !(w in PRONOUNCE)))];
 const words = s => plain(s).split(/\s+/).filter(Boolean).length;
