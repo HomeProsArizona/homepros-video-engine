@@ -8,7 +8,9 @@ const J = async u => (await fetch(u)).json();
 const FD_ = `films/${FID}/`;
 const [F, GEOF, MAPS, ALL, AL, SH, CARDS] = await Promise.all([J(FD_ + 'film.json'), J(FD_ + 'geo.json'), J(FD_ + 'maps.json'), J('maps/mosaics.json'), J(FD_ + `align-${LANG}.json`), J('shared/acs21.json'), J('shared/cards.json')]);
 const L = o => (o && typeof o === 'object' && !Array.isArray(o) && (o.es !== undefined || o.en !== undefined)) ? o[LANG] : o;
-const CT = CARDS[CARD], BROKER = CARD === 'danae' ? 'HOMEPROS ADVANTAGE' : 'HOMEPROS';
+const HUBIMG = CARD === 'hub' ? await new Promise((ok, no) => { const im = new Image(); im.onload = () => ok(im); im.onerror = () => no(new Error('hub card')); im.src = `shared/endcard-hub-${LANG}.png`; }) : null;
+const PHOTOS = await Promise.all((F.photos || []).map(ph => new Promise((ok, no) => { const im = new Image(); im.onload = () => ok({ ...ph, im }); im.onerror = () => no(new Error('photo ' + ph.src)); im.src = FD_ + ph.src; })));
+const CT = CARDS[CARD] || CARDS.josh, BROKER = CARD === 'danae' ? 'HOMEPROS ADVANTAGE' : 'HOMEPROS';
 const MOS = ALL.filter(m => m.z <= 9 || MAPS.includes(m.name));
 const IMG = {};
 await Promise.all(MOS.map(m => new Promise((ok, no) => { const im = new Image(); im.onload = () => { IMG[m.name] = im; ok(); }; im.onerror = () => no(new Error('map ' + m.name)); im.src = 'maps/' + m.name + '.jpg'; })));
@@ -68,7 +70,7 @@ STOPS.forEach((s, k) => {
 });
 let ALLV = null;
 if (T_LIST) {
-  ALLV = fit(unionBox(STOPS.map(s => s.box)), 820, 360); ALLV.z = Math.min(ALLV.z, 12.5); ALLV.v += 30 / (256 * Math.pow(2, ALLV.z + .12));
+  ALLV = fit(unionBox((F.listStops ? STOPS.filter(s => F.listStops.includes(s.cue)) : STOPS).map(s => s.box)), 820, 360); ALLV.z = Math.min(ALLV.z, 12.5); ALLV.v += 30 / (256 * Math.pow(2, ALLV.z + .12));
   KEYS.push({ t: T_LIST - .45, d: 1.1, u: ALLV.u, v: ALLV.v, z: ALLV.z, bump: .3 });
   KEYS.push({ t: T_LIST + .65, d: Math.max(.1, END - T_LIST), u: ALLV.u, v: ALLV.v, z: ALLV.z + .25, lin: 1 });
 }
@@ -180,14 +182,14 @@ function drawStop(t, s, k) {
     const t0 = (s.subs[j] ?? s.name) - .15; if (t < t0) return;
     if (gg.rings.length) {
       const p = ringsPath(gg.rings), len = ringsLen(gg.rings), draw = eo(seg(t, t0, .7));
-      g.save(); g.globalAlpha = .30 * draw * dim; g.fillStyle = s.water ? '#4FC3F7' : COL.yel; g.fill(p); g.restore();
+      const [bx0, by0] = P(gg.bbox[0], gg.bbox[3]), [bx1, by1] = P(gg.bbox[2], gg.bbox[1]); const cover = clamp(((Math.min(W, bx1) - Math.max(0, bx0)) * (Math.min(H, by1) - Math.max(0, by0))) / (W * H)); g.save(); g.globalAlpha = (CAM.z > 13.2 || cover > .2 ? .08 : .30) * draw * dim; g.fillStyle = s.water ? '#4FC3F7' : COL.yel; g.fill(p); g.restore();
       g.save(); g.setLineDash([len * draw, len * 2 + 10]); g.shadowColor = s.water ? '#4FC3F7' : COL.yel; g.shadowBlur = active ? 28 : 12;
       g.strokeStyle = s.water ? '#B3E5FC' : '#FFE680'; g.lineWidth = active ? 6 : 3.5; g.globalAlpha = dim; g.stroke(p); g.restore();
     }
     const d = seg(t, t0 + .2, .4); if (d <= 0) return;
     const [x, y0] = P(gg.lon, gg.lat), y = y0 - (1 - back(d)) * 140 * (d < 1 ? 1 : 0);
-    pin(x, y, active ? 1.1 : .8, d);
-    if (j === 0 || s.subs.length) {
+    if (!s.noPin) pin(x, y, active ? 1.1 : .8, d);
+    if (!F.noTags && !s.noPin && (j === 0 || s.subs.length)) {
       const tag = s.subs.length ? (s.subRanks?.[j] ?? s.rank) : L(s.rank);
       const lb = popScale(t, t0 + .5, .2);
       if (lb > 0 && tag) withScale(lb, x, y - 110, () => { const txt = /^\d/.test(String(tag)) ? '#' + tag : String(tag); font(40, 900, FDS); const tw = g.measureText(txt).width; boxed(txt, x - tw / 2 - 7, y - (active ? 112 : 88), active ? 40 : 32, COL.org, '#fff'); });
@@ -238,7 +240,7 @@ function drawStats(t) {
     if (t < t0 || t > t1 + .25) continue;
     const out = seg(t, t1, .25), cy = st.y || 700;
     const cnt = st.num !== undefined ? seg(t, t0 + .1, .6) : 1;
-    const txt = st.num !== undefined ? fmt(cnt >= 1 ? st.num : st.num * eo(cnt), st) : L(st.text);
+    const so = { ...st, suf: L(st.suf), pre: L(st.pre) }; const txt = st.num !== undefined ? fmt(cnt >= 1 ? st.num : st.num * eo(cnt), so) : L(st.text);
     const s = popScale(t, t0, .22, .25) * (1 - out);
     withScale(s, 510, cy, () => {
       const sz = fitSize(txt, 900, st.size || 150); font(sz, 900, FDS, 2); const tw = g.measureText(txt).width + sz * .32;
@@ -318,6 +320,7 @@ function drawEnd(t) {
   const a = seg(t, END, .3); if (a <= 0) return;
   TX = [];
   g.fillStyle = `rgba(10,12,18,${.82 * a})`; g.fillRect(0, 0, W, H);
+  if (HUBIMG) { const k = eo(seg(t, END, .45)); g.globalAlpha = k; g.drawImage(HUBIMG, 0, (1 - k) * 40, W, H); g.globalAlpha = 1; return; }
   const s = popScale(t, END + .15, .25, .2); if (s <= 0) return;
   withScale(s, 540, 760, () => {
     pin(540, 620, 1.6, 1);
@@ -327,13 +330,34 @@ function drawEnd(t) {
     if (CT[3]) { font(70, 900, FDS, 3); tw = g.measureText(CT[3]).width; boxed(CT[3], 540 - tw / 2 - 11, 1110, 70, COL.org, '#fff', 900, FDS, 3); }
   });
 }
+function drawPhoto(t) {
+  for (const ph of PHOTOS) {
+    const c0 = CUE(ph.cue); if (c0 === null) continue;
+    const t0 = c0 + (ph.off || 0), t1 = ph.until ? CUE(ph.until) + (ph.uoff || 0) : t0 + (ph.dur || 4);
+    if (t < t0 || t > t1 + .3) continue;
+    const inn = eo(seg(t, t0, .35)), out = seg(t, t1, .3), a = inn * (1 - out);
+    const im = ph.im, mw = ph.w || 860, mh = ph.h || 410, ar = im.width / im.height;
+    let fw = mw, fh = mw / ar; if (fh > mh) { fh = mh; fw = mh * ar; }
+    const cx = 510, cy = (ph.y || 838) + (1 - inn) * 50, x = cx - fw / 2, y = cy - fh / 2;
+    g.save(); g.globalAlpha = a; g.translate(cx, cy); g.rotate((ph.tilt ?? -1.2) * Math.PI / 180 * (1 - .4 * inn)); g.translate(-cx, -cy);
+    g.shadowColor = 'rgba(0,0,0,.6)'; g.shadowBlur = 40; g.fillStyle = '#fff'; g.fillRect(x - 12, y - 12, fw + 24, fh + 24); g.shadowColor = 'transparent';
+    g.save(); g.beginPath(); g.rect(x, y, fw, fh); g.clip();
+    const z = 1 + .07 * clamp((t - t0) / Math.max(1, t1 - t0)), zw = fw * z, zh = fh * z;
+    g.drawImage(im, cx - zw / 2 + (ph.pan || 0) * (z - 1) * fw, cy - zh / 2, zw, zh);
+    const cr = L(ph.credit);
+    if (cr) { const gr = g.createLinearGradient(0, y + fh - 64, 0, y + fh); gr.addColorStop(0, 'rgba(0,0,0,0)'); gr.addColorStop(1, 'rgba(0,0,0,.72)'); g.fillStyle = gr; g.fillRect(x, y + fh - 64, fw, 64);
+      let fs = 20; font(fs, 600, FT); while (g.measureText(cr).width > fw - 36 && fs > 13) { fs--; font(fs, 600, FT); } g.fillStyle = 'rgba(255,255,255,.9)'; g.fillText(cr, x + 18, y + fh - 16); note(cr, x + 18, y + fh - 16, fs, g.measureText(cr).width); }
+    g.restore();
+    g.restore();
+  }
+}
 function render(t) {
   TX = [];
   g.setTransform(1, 0, 0, 1, 0, 0);
   CAM = camAt(t);
   drawMap(); drawArizona(t); drawDots(t);
   STOPS.forEach((s, k) => drawStop(t, s, k));
-  if (t < END) { drawTitle(t); drawStats(t); drawCard(t); drawList(t); drawCTA(t); drawCaption(t); }
+  if (t < END) { drawTitle(t); drawStats(t); drawPhoto(t); drawCard(t); drawList(t); drawCTA(t); drawCaption(t); }
   drawEnd(t);
 }
 function events() {
@@ -346,6 +370,7 @@ function events() {
     if (!s.noCard) { E(s.name - .1, 'card'); (s.subs.length ? s.subs.map(x => x + .5) : (s.num !== undefined ? [s.val] : [])).forEach(x => { E(x, 'count', { dur: .55 }); E(x + .55, 'stamp'); }); }
   });
   for (const st of F.stats || []) { const t0 = CUE(st.cue); if (t0 !== null) { E(t0, 'thunk'); if (st.num !== undefined) E(t0 + .1, 'count', { dur: .6 }); } }
+  for (const ph of PHOTOS) { const c0 = CUE(ph.cue); if (c0 !== null) E(c0 + (ph.off || 0), 'card'); }
   if (T_LIST) { E(T_LIST - .45, 'whoosh', { dur: 1.1, far: 1 }); const n = (F.list || STOPS).length; for (let k = 0; k < n; k++) E(T_LIST + k * .09, 'tick'); }
   if (T_CTA) { E(T_CTA, 'thunk'); E(T_CTA + (F.ctaLag?.[LANG] ?? .45), 'thunk'); }
   E(END, 'end');

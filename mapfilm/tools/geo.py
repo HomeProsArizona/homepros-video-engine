@@ -12,6 +12,8 @@ LAYERS = {
     'county': [(B + '/State_County/MapServer/37', "STATE='04' AND NAME IN ({n})")],
     'lake': [(B + '/Hydro/MapServer/1', "NAME IN ({n})")],
     'park': [(B + '/tigerWMS_PhysicalFeatures/MapServer/17', "NAME IN ({n})")],
+    'res': [(B + '/AIANNHA/MapServer/2', "NAME IN ({n})")],
+    'tribsub': [(B + '/AIANNHA/MapServer/1', "NAME IN ({n})")],
 }
 AZ_ENV = '-115.0,31.2,-108.9,37.1'
 def q(url, where, off):
@@ -33,7 +35,7 @@ def main():
         if kind == 'point':
             out[key] = {'lon': s['lon'], 'lat': s['lat'], 'rings': []}
         else:
-            off = {'place': .0003, 'county': .003, 'lake': .0003, 'park': .002}[kind]
+            off = {'place': .0003, 'county': .003, 'lake': .0003, 'park': .002, 'res': .002, 'tribsub': .0003}[kind]
             feats = []
             for url, w in LAYERS[kind]:
                 feats += q(url, w.format(n="'" + s['name'].replace("'", "''") + "'"), off)
