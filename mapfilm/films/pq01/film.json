@@ -1,0 +1,299 @@
+{
+ "id": "PQ-01",
+ "num": "01",
+ "series": "porque",
+ "kicker": {
+  "es": "¿POR QUÉ?",
+  "en": "WHY?"
+ },
+ "title": {
+  "es": [
+   [
+    [
+     "LA REGLA ",
+     0
+    ],
+    [
+     "55+",
+     1
+    ]
+   ],
+   [
+    [
+     "DE SUN CITY",
+     0
+    ]
+   ]
+  ],
+  "en": [
+   [
+    [
+     "SUN CITY'S ",
+     0
+    ],
+    [
+     "55+",
+     1
+    ]
+   ],
+   [
+    [
+     "RULE",
+     0
+    ]
+   ]
+  ]
+ },
+ "source": {
+  "es": "Fuentes: Museo Del Webb Sun Cities · SCHOA · 24 CFR 100.305 · Censo ACS 2023",
+  "en": "Sources: Del Webb Sun Cities Museum · SCHOA · 24 CFR 100.305 · Census ACS 2023"
+ },
+ "label": {
+  "es": "SUN CITY",
+  "en": "SUN CITY"
+ },
+ "cta": {
+  "es": [
+   "MÁNDASELO A",
+   "QUIEN BUSCA CASA"
+  ],
+  "en": [
+   "SEND THIS TO",
+   "A HOME BUYER"
+  ]
+ },
+ "ctaLag": {
+  "es": 0.5,
+  "en": 0.4
+ },
+ "geo": {
+  "suncity": {
+   "kind": "place",
+   "name": "Sun City CDP"
+  },
+  "peoria": {
+   "kind": "place",
+   "name": "Peoria city",
+   "detail": [
+    11
+   ]
+  },
+  "youngtown": {
+   "kind": "place",
+   "name": "Youngtown town"
+  },
+  "circles": {
+   "kind": "point",
+   "lon": -112.2892,
+   "lat": 33.62005
+  }
+ },
+ "stops": [
+  {
+   "keys": [
+    "suncity"
+   ],
+   "title": "Sun City",
+   "noCard": true,
+   "cue": "hook"
+  },
+  {
+   "keys": [
+    "suncity"
+   ],
+   "title": "Sun City",
+   "rank": "1960",
+   "label": {
+    "es": "ABRIÓ EL 1 DE ENERO",
+    "en": "OPENED JANUARY 1"
+   },
+   "num": 27492,
+   "suf": {
+    "es": " CASAS",
+    "en": " HOMES"
+   },
+   "cue": "s1"
+  },
+  {
+   "keys": [
+    "circles"
+   ],
+   "title": "Sun City",
+   "z": 14.7,
+   "noCard": true,
+   "cue": "s2",
+   "noPin": true
+  },
+  {
+   "keys": [
+    "peoria"
+   ],
+   "title": "Peoria",
+   "rank": "70s",
+   "label": {
+    "es": "BONOS ESCOLARES FALLIDOS",
+    "en": "SCHOOL BONDS THAT FAILED"
+   },
+   "value": {
+    "es": "12+ VECES",
+    "en": "12+ TIMES"
+   },
+   "cue": "s3"
+  },
+  {
+   "keys": [
+    "youngtown"
+   ],
+   "title": "Youngtown",
+   "rank": "1954",
+   "label": {
+    "es": "QUITÓ LA REGLA DE EDAD EN",
+    "en": "DROPPED THE AGE RULE IN"
+   },
+   "value": "1999",
+   "cue": "s4"
+  }
+ ],
+ "stats": [
+  {
+   "cue": "st90",
+   "text": {
+    "es": "90 DÍAS",
+    "en": "90 DAYS"
+   },
+   "label": {
+    "es": "MÁXIMO AL AÑO PARA MENORES DE 19",
+    "en": "YEARLY MAX FOR ANYONE UNDER 19"
+   },
+   "dur": 4.2
+  },
+  {
+   "cue": "st100k",
+   "num": 100000,
+   "label": {
+    "es": "VISITAS · ESPERABA 10,000",
+    "en": "VISITORS · EXPECTED 10,000"
+   },
+   "dur": 2.4
+  },
+  {
+   "cue": "st237",
+   "num": 237,
+   "suf": {
+    "es": " CASAS",
+    "en": " HOMES"
+   },
+   "label": {
+    "es": "VENDIDAS ESE FIN DE SEMANA",
+    "en": "SOLD THAT WEEKEND"
+   },
+   "dur": 2.6
+  },
+  {
+   "cue": "st8500",
+   "num": 8500,
+   "pre": "$",
+   "label": {
+    "es": "EL MODELO MÁS SENCILLO",
+    "en": "THE SIMPLEST MODEL"
+   },
+   "dur": 2.8
+  },
+  {
+   "cue": "stlaw",
+   "text": {
+    "es": "LEY DE VIVIENDA JUSTA",
+    "en": "FAIR HOUSING ACT"
+   },
+   "size": 104,
+   "label": {
+    "es": "EXCEPCIÓN: VIVIENDA PARA MAYORES",
+    "en": "EXCEPTION: HOUSING FOR OLDER PERSONS"
+   },
+   "until": "st80"
+  },
+  {
+   "cue": "st80",
+   "num": 80,
+   "suf": "%",
+   "label": {
+    "es": "MÍNIMO FEDERAL · ALGUIEN DE 55+",
+    "en": "FEDERAL MINIMUM · SOMEONE 55+"
+   },
+   "until": "st100"
+  },
+  {
+   "cue": "st100",
+   "num": 100,
+   "suf": "%",
+   "color": "org",
+   "label": {
+    "es": "SUN CITY · 55+ EN CADA CASA",
+    "en": "SUN CITY · 55+ IN EVERY HOME"
+   },
+   "dur": 5.5
+  },
+  {
+   "cue": "st1974",
+   "text": "1974",
+   "label": {
+    "es": "EL CONDADO VOTÓ 3 A 1",
+    "en": "THE COUNTY VOTED 3 TO 1"
+   },
+   "dur": 4.5
+  }
+ ],
+ "listHead": {
+  "es": "EDAD MEDIA",
+  "en": "MEDIAN AGE"
+ },
+ "list": [
+  {
+   "rank": "",
+   "name": "Youngtown",
+   "value": {
+    "es": "39 AÑOS",
+    "en": "39"
+   }
+  },
+  {
+   "rank": "",
+   "name": "Sun City",
+   "value": {
+    "es": "72 AÑOS",
+    "en": "72"
+   }
+  }
+ ],
+ "listNote": {
+  "es": "Censo de EE.UU. · ACS 2023",
+  "en": "U.S. Census · ACS 2023"
+ },
+ "noTags": true,
+ "photos": [
+  {
+   "cue": "s1",
+   "off": 2.2,
+   "until": "st100k",
+   "uoff": -0.35,
+   "src": "img/2018663534.jpg",
+   "credit": {
+    "es": "Foto: Carol M. Highsmith, 2018 · Biblioteca del Congreso",
+    "en": "Photo: Carol M. Highsmith, 2018 · Library of Congress"
+   },
+   "tilt": -1.2
+  },
+  {
+   "cue": "st8500",
+   "off": 3.0,
+   "until": "s2",
+   "uoff": -0.5,
+   "src": "img/2018663470.jpg",
+   "credit": {
+    "es": "Foto: Carol M. Highsmith, 2018 · Biblioteca del Congreso",
+    "en": "Photo: Carol M. Highsmith, 2018 · Library of Congress"
+   },
+   "tilt": 1.2
+  }
+ ]
+}

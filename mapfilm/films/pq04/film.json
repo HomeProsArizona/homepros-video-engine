@@ -1,0 +1,185 @@
+{
+ "id": "PQ-04",
+ "num": "04",
+ "series": "porque",
+ "kicker": {
+  "es": "¿POR QUÉ?",
+  "en": "WHY?"
+ },
+ "title": {
+  "es": [
+   [
+    [
+     "LA ",
+     0
+    ],
+    [
+     "NACIÓN",
+     1
+    ],
+    [
+     " EN",
+     0
+    ]
+   ],
+   [
+    [
+     "MEDIO DEL VALLE",
+     0
+    ]
+   ]
+  ],
+  "en": [
+   [
+    [
+     "THE ",
+     0
+    ],
+    [
+     "NATION",
+     1
+    ]
+   ],
+   [
+    [
+     "IN THE VALLEY",
+     0
+    ]
+   ]
+  ]
+ },
+ "source": {
+  "es": "Fuentes: SRPMIC · ADOT · FHWA · Phoenix New Times",
+  "en": "Sources: SRPMIC · ADOT · FHWA · Phoenix New Times"
+ },
+ "label": {
+  "es": "COMUNIDAD INDÍGENA PIMA-MARICOPA",
+  "en": "PIMA-MARICOPA INDIAN COMMUNITY"
+ },
+ "cta": {
+  "es": [
+   "MÁNDASELO A",
+   "QUIEN MANEJA LA 101"
+  ],
+  "en": [
+   "SEND THIS TO",
+   "A 101 COMMUTER"
+  ]
+ },
+ "ctaLag": {
+  "es": 0.5,
+  "en": 0.4
+ },
+ "geo": {
+  "srp": {
+   "kind": "res",
+   "name": "Salt River Reservation",
+   "detail": [
+    11,
+    13
+   ]
+  },
+  "l101": {
+   "kind": "point",
+   "lon": -111.8915,
+   "lat": 33.515
+  }
+ },
+ "stops": [
+  {
+   "keys": [
+    "srp"
+   ],
+   "title": "Salt River",
+   "noCard": true,
+   "cue": "hook"
+  },
+  {
+   "keys": [
+    "srp"
+   ],
+   "title": "Salt River",
+   "rank": {
+    "es": "HOY",
+    "en": "NOW"
+   },
+   "num": 52600,
+   "suf": " ACRES",
+   "vcue": "s1b",
+   "cue": "s1"
+  },
+  {
+   "keys": [
+    "l101"
+   ],
+   "title": "Loop 101",
+   "z": 13.2,
+   "noCard": true,
+   "noPin": true,
+   "cue": "s2"
+  }
+ ],
+ "stats": [
+  {
+   "cue": "st680",
+   "num": 680000,
+   "suf": " ACRES",
+   "label": {
+    "es": "ENERO DE 1879",
+    "en": "JANUARY 1879"
+   },
+   "until": "st466"
+  },
+  {
+   "cue": "st466",
+   "num": 46627,
+   "suf": " ACRES",
+   "color": "org",
+   "label": {
+    "es": "JUNIO DE 1879",
+    "en": "JUNE 1879"
+   },
+   "until": "st90"
+  },
+  {
+   "cue": "st90",
+   "text": "-90%",
+   "label": {
+    "es": "EN CINCO MESES",
+    "en": "IN FIVE MONTHS"
+   },
+   "dur": 2.8
+  },
+  {
+   "cue": "st19",
+   "num": 19000,
+   "suf": " ACRES",
+   "label": {
+    "es": "RESERVA NATURAL",
+    "en": "NATURAL PRESERVE"
+   },
+   "until": "st12"
+  },
+  {
+   "cue": "st12",
+   "text": "~12,000 ACRES",
+   "label": {
+    "es": "DE CULTIVO",
+    "en": "FARMED"
+   },
+   "dur": 3.2
+  },
+  {
+   "cue": "st247",
+   "num": 247,
+   "pre": "$",
+   "suf": "M",
+   "label": {
+    "es": "DERECHO DE VÍA · 1990 · ~9 MILLAS",
+    "en": "RIGHT OF WAY · 1990 · ~9 MILES"
+   },
+   "dur": 4.5
+  }
+ ],
+ "noTags": true
+}

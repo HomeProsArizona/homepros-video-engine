@@ -1,0 +1,304 @@
+{
+ "id": "PQ-05",
+ "num": "05",
+ "series": "porque",
+ "kicker": {
+  "es": "¿POR QUÉ?",
+  "en": "WHY?"
+ },
+ "title": {
+  "es": [
+   [
+    [
+     "EL HOMBRE ",
+     0
+    ],
+    [
+     "DETRÁS",
+     1
+    ]
+   ],
+   [
+    [
+     "DE SUN CITY",
+     0
+    ]
+   ]
+  ],
+  "en": [
+   [
+    [
+     "THE MAN ",
+     0
+    ],
+    [
+     "BEHIND",
+     1
+    ]
+   ],
+   [
+    [
+     "SUN CITY",
+     0
+    ]
+   ]
+  ]
+ },
+ "source": {
+  "es": "Fuentes: Las Vegas Review-Journal · Las Vegas Sun · KJZZ · UNLV · Museo Del Webb Sun Cities",
+  "en": "Sources: Las Vegas Review-Journal · Las Vegas Sun · KJZZ · UNLV · Del Webb Sun Cities Museum"
+ },
+ "label": {
+  "es": "DEL WEBB",
+  "en": "DEL WEBB"
+ },
+ "cta": {
+  "es": [
+   "MÁNDASELO A",
+   "TU VECINO DEL WEBB"
+  ],
+  "en": [
+   "SEND THIS TO",
+   "A DEL WEBB NEIGHBOR"
+  ]
+ },
+ "ctaLag": {
+  "es": 0.5,
+  "en": 0.4
+ },
+ "geo": {
+  "suncity": {
+   "kind": "place",
+   "name": "Sun City CDP"
+  },
+  "luke": {
+   "kind": "point",
+   "lon": -112.383,
+   "lat": 33.535
+  },
+  "huach": {
+   "kind": "point",
+   "lon": -110.35,
+   "lat": 31.555
+  },
+  "poston": {
+   "kind": "place",
+   "name": "Poston CDP",
+   "detail": [
+    11
+   ]
+  },
+  "scw": {
+   "kind": "place",
+   "name": "Sun City West CDP"
+  },
+  "anthem": {
+   "kind": "place",
+   "name": "Anthem CDP"
+  },
+  "phx": {
+   "kind": "point",
+   "lon": -112.074,
+   "lat": 33.448,
+   "detail": []
+  }
+ },
+ "stops": [
+  {
+   "keys": [
+    "suncity"
+   ],
+   "title": "Sun City",
+   "noCard": true,
+   "cue": "hook"
+  },
+  {
+   "keys": [
+    "luke"
+   ],
+   "title": "Luke",
+   "noCard": true,
+   "z": 11.5,
+   "cue": "s1"
+  },
+  {
+   "keys": [
+    "poston"
+   ],
+   "title": "Poston",
+   "rank": "1942",
+   "label": {
+    "es": "CAMPO DE CONFINAMIENTO",
+    "en": "INCARCERATION CAMP"
+   },
+   "value": "17,000+",
+   "cue": "s2"
+  },
+  {
+   "keys": [
+    "phx"
+   ],
+   "title": "Phoenix",
+   "noCard": true,
+   "noPin": true,
+   "z": 10.2,
+   "cue": "st45"
+  },
+  {
+   "keys": [
+    "suncity"
+   ],
+   "title": "Sun City",
+   "rank": "1960",
+   "label": {
+    "es": "ESPERABA 10,000",
+    "en": "EXPECTED 10,000"
+   },
+   "num": 100000,
+   "suf": {
+    "es": " VISITAS",
+    "en": " VISITORS"
+   },
+   "vcue": "s3v",
+   "cue": "s3"
+  },
+  {
+   "keys": [
+    "scw"
+   ],
+   "title": "Sun City West",
+   "rank": "1978",
+   "label": {
+    "es": "CONSTRUIDA 1978–1997",
+    "en": "BUILT 1978–1997"
+   },
+   "num": 16900,
+   "suf": {
+    "es": " CASAS",
+    "en": " HOMES"
+   },
+   "cue": "s4"
+  },
+  {
+   "keys": [
+    "anthem"
+   ],
+   "title": "Anthem",
+   "rank": "1999",
+   "label": {
+    "es": "SIN RESTRICCIÓN DE EDAD",
+    "en": "NO AGE RESTRICTION"
+   },
+   "num": 5860,
+   "suf": " ACRES",
+   "cue": "s5"
+  }
+ ],
+ "stats": [
+  {
+   "cue": "st1899",
+   "text": "1899",
+   "label": {
+    "es": "NACE EN FRESNO, CALIFORNIA",
+    "en": "BORN IN FRESNO, CALIFORNIA"
+   },
+   "dur": 3.2
+  },
+  {
+   "cue": "st45",
+   "num": 2.8,
+   "dec": 1,
+   "pre": "$",
+   "suf": "M",
+   "label": {
+    "es": "LOS YANKEES · 1945 · CON 2 SOCIOS",
+    "en": "THE YANKEES · 1945 · WITH 2 PARTNERS"
+   },
+   "until": "st10"
+  },
+  {
+   "cue": "st10",
+   "num": 10,
+   "color": "org",
+   "label": {
+    "es": "SERIES MUNDIALES EN 20 AÑOS",
+    "en": "WORLD SERIES IN 20 YEARS"
+   },
+   "dur": 3.0
+  },
+  {
+   "cue": "st46",
+   "text": "FLAMINGO · 1946",
+   "size": 110,
+   "label": {
+    "es": "LAS VEGAS",
+    "en": "LAS VEGAS"
+   },
+   "until": "stcas"
+  },
+  {
+   "cue": "stcas",
+   "text": "SAHARA · MINT",
+   "size": 110,
+   "label": {
+    "es": "SUS PROPIOS CASINOS",
+    "en": "HIS OWN CASINOS"
+   },
+   "dur": 3.2
+  }
+ ],
+ "listHead": {
+  "es": "COMUNIDADES DEL WEBB EN ARIZONA",
+  "en": "DEL WEBB COMMUNITIES IN ARIZONA"
+ },
+ "list": [
+  {
+   "rank": "",
+   "name": "Sun City",
+   "value": "1960"
+  },
+  {
+   "rank": "",
+   "name": "Sun City West",
+   "value": "1978"
+  },
+  {
+   "rank": "",
+   "name": "Anthem",
+   "value": "1999"
+  }
+ ],
+ "photos": [
+  {
+   "cue": "s2",
+   "off": 1.8,
+   "until": "st45",
+   "uoff": -0.4,
+   "src": "img/2022654723.jpg",
+   "credit": {
+    "es": "Foto: Francis Stewart, WRA, 1942 · Biblioteca del Congreso",
+    "en": "Photo: Francis Stewart, WRA, 1942 · Library of Congress"
+   },
+   "tilt": -1.0,
+   "h": 460
+  },
+  {
+   "cue": "s3v",
+   "off": 1.3,
+   "until": "s4",
+   "uoff": -0.3,
+   "src": "img/2018663534.jpg",
+   "credit": {
+    "es": "Foto: Carol M. Highsmith, 2018 · Biblioteca del Congreso",
+    "en": "Photo: Carol M. Highsmith, 2018 · Library of Congress"
+   },
+   "tilt": 1.2
+  }
+ ],
+ "noTags": true,
+ "listStops": [
+  "s3",
+  "s4",
+  "s5"
+ ]
+}

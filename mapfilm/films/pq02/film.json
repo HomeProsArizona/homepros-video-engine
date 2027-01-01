@@ -1,0 +1,256 @@
+{
+ "id": "PQ-02",
+ "num": "02",
+ "series": "porque",
+ "kicker": {
+  "es": "¿POR QUÉ?",
+  "en": "WHY?"
+ },
+ "title": {
+  "es": [
+   [
+    [
+     "SIN IMPUESTO ",
+     0
+    ],
+    [
+     "DEL PUEBLO",
+     1
+    ]
+   ],
+   [
+    [
+     "EN PARADISE VALLEY",
+     0
+    ]
+   ]
+  ],
+  "en": [
+   [
+    [
+     "NO ",
+     0
+    ],
+    [
+     "TOWN TAX",
+     1
+    ]
+   ],
+   [
+    [
+     "IN PARADISE VALLEY",
+     0
+    ]
+   ]
+  ]
+ },
+ "source": {
+  "es": "Fuentes: Informe financiero anual de Paradise Valley (AF 2024) · Policía de PV · Censo ACS",
+  "en": "Sources: Town of Paradise Valley FY2024 annual financial report · PV Police · Census ACS"
+ },
+ "label": {
+  "es": "PARADISE VALLEY",
+  "en": "PARADISE VALLEY"
+ },
+ "cta": {
+  "es": [
+   "MÁNDASELO A",
+   "TU AMIGO CURIOSO"
+  ],
+  "en": [
+   "SEND THIS TO",
+   "A CURIOUS FRIEND"
+  ]
+ },
+ "ctaLag": {
+  "es": 0.5,
+  "en": 0.4
+ },
+ "geo": {
+  "pv": {
+   "kind": "place",
+   "name": "Paradise Valley town"
+  },
+  "phx": {
+   "kind": "place",
+   "name": "Phoenix city",
+   "detail": []
+  },
+  "scot": {
+   "kind": "place",
+   "name": "Scottsdale city",
+   "detail": []
+  }
+ },
+ "stops": [
+  {
+   "keys": [
+    "pv"
+   ],
+   "title": "Paradise Valley",
+   "noCard": true,
+   "cue": "hook"
+  },
+  {
+   "keys": [
+    "phx",
+    "scot"
+   ],
+   "title": "Phoenix · Scottsdale",
+   "noCard": true,
+   "noPin": true,
+   "cue": "s1"
+  },
+  {
+   "keys": [
+    "pv"
+   ],
+   "title": "Paradise Valley",
+   "rank": "1961",
+   "label": {
+    "es": "SE INCORPORÓ 24 DE MAYO · LOTE MÍNIMO",
+    "en": "INCORPORATED MAY 24 · MINIMUM LOT"
+   },
+   "value": {
+    "es": "1 ACRE",
+    "en": "1 ACRE"
+   },
+   "cue": "s2"
+  }
+ ],
+ "stats": [
+  {
+   "cue": "st2m",
+   "text": "$2M+",
+   "label": {
+    "es": "VALOR MEDIO DE UNA CASA · CENSO ACS",
+    "en": "MEDIAN HOME VALUE · CENSUS ACS"
+   },
+   "dur": 2.8
+  },
+  {
+   "cue": "stcty",
+   "text": {
+    "es": "CONDADO + ESCUELAS: SÍ",
+    "en": "COUNTY + SCHOOLS: YES"
+   },
+   "size": 96,
+   "label": {
+    "es": "IMPUESTO A LA PROPIEDAD",
+    "en": "PROPERTY TAX"
+   },
+   "until": "sttown"
+  },
+  {
+   "cue": "sttown",
+   "text": {
+    "es": "DEL PUEBLO: $0",
+    "en": "TOWN: $0"
+   },
+   "color": "org",
+   "size": 120,
+   "label": {
+    "es": "IMPUESTO A LA PROPIEDAD",
+    "en": "PROPERTY TAX"
+   },
+   "until": "stgf"
+  },
+  {
+   "cue": "stgf",
+   "num": 55.6,
+   "dec": 1,
+   "pre": "$",
+   "suf": "M",
+   "label": {
+    "es": "FONDO GENERAL · AÑO FISCAL 2024",
+    "en": "GENERAL FUND · FISCAL 2024"
+   },
+   "until": "st35"
+  },
+  {
+   "cue": "st35",
+   "num": 34.9,
+   "dec": 1,
+   "pre": "$",
+   "suf": "M",
+   "label": {
+    "es": "IMPUESTO DE VENTAS",
+    "en": "SALES TAX"
+   },
+   "until": "st66"
+  },
+  {
+   "cue": "st66",
+   "num": 6.6,
+   "dec": 1,
+   "pre": "$",
+   "suf": "M",
+   "label": {
+    "es": "IMPUESTO A HOTELES",
+    "en": "BED TAX ON HOTEL STAYS"
+   },
+   "until": "st75"
+  },
+  {
+   "cue": "st75",
+   "text": {
+    "es": "3 DE CADA 4",
+    "en": "3 OF EVERY 4"
+   },
+   "color": "org",
+   "label": {
+    "es": "DÓLARES DEL FONDO GENERAL",
+    "en": "GENERAL FUND DOLLARS"
+   },
+   "dur": 3.2
+  },
+  {
+   "cue": "st1987",
+   "text": "1987",
+   "label": {
+    "es": "PRIMERAS CÁMARAS DE TRÁNSITO EN EE.UU.",
+    "en": "FIRST PHOTO ENFORCEMENT IN THE U.S."
+   },
+   "dur": 4.5
+  }
+ ],
+ "photos": [
+  {
+   "cue": "src",
+   "off": 0.3,
+   "until": "s1",
+   "uoff": -0.3,
+   "src": "img/2018703317.jpg",
+   "credit": {
+    "es": "Foto: Carol M. Highsmith, 2018 · Biblioteca del Congreso",
+    "en": "Photo: Carol M. Highsmith, 2018 · Library of Congress"
+   },
+   "tilt": -1.2
+  },
+  {
+   "cue": "s2",
+   "off": 2.6,
+   "until": "lots",
+   "uoff": -0.3,
+   "src": "img/2018702290.jpg",
+   "credit": {
+    "es": "Foto: Carol M. Highsmith, 2018 · Biblioteca del Congreso",
+    "en": "Photo: Carol M. Highsmith, 2018 · Library of Congress"
+   },
+   "tilt": 1.2
+  },
+  {
+   "cue": "lots",
+   "off": 0.3,
+   "until": "stcty",
+   "uoff": -0.4,
+   "src": "img/2018703516.jpg",
+   "credit": {
+    "es": "Foto: Carol M. Highsmith, 2018 · Biblioteca del Congreso",
+    "en": "Photo: Carol M. Highsmith, 2018 · Library of Congress"
+   },
+   "tilt": -1.0
+  }
+ ],
+ "noTags": true
+}

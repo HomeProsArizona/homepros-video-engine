@@ -1,0 +1,237 @@
+{
+ "id": "PQ-03",
+ "num": "03",
+ "series": "porque",
+ "kicker": {
+  "es": "¿POR QUÉ?",
+  "en": "WHY?"
+ },
+ "title": {
+  "es": [
+   [
+    [
+     "LA ",
+     0
+    ],
+    [
+     "DONA",
+     1
+    ],
+    [
+     " DEL TIEMPO",
+     0
+    ]
+   ],
+   [
+    [
+     "EN ARIZONA",
+     0
+    ]
+   ]
+  ],
+  "en": [
+   [
+    [
+     "ARIZONA'S ",
+     0
+    ],
+    [
+     "TIME",
+     1
+    ]
+   ],
+   [
+    [
+     "DONUT",
+     0
+    ]
+   ]
+  ]
+ },
+ "source": {
+  "es": "Fuentes: Legislatura de AZ (SB 1, 1968) · ASU · Navajo Times · Arizona Republic",
+  "en": "Sources: AZ Legislature (SB 1, 1968) · ASU · Navajo Times · Arizona Republic"
+ },
+ "label": {
+  "es": "¿CAMBIA LA HORA?",
+  "en": "CHANGES CLOCKS?"
+ },
+ "cta": {
+  "es": [
+   "MÁNDASELO A",
+   "QUIEN VA AL NORTE"
+  ],
+  "en": [
+   "SEND THIS TO",
+   "A ROAD-TRIPPER"
+  ]
+ },
+ "ctaLag": {
+  "es": 0.5,
+  "en": 0.4
+ },
+ "geo": {
+  "nav": {
+   "kind": "res",
+   "name": "Navajo Nation Reservation",
+   "detail": []
+  },
+  "hopi": {
+   "kind": "res",
+   "name": "Hopi Reservation",
+   "detail": [
+    11
+   ]
+  },
+  "jed": {
+   "kind": "tribsub",
+   "name": "Jeddito Chapter",
+   "detail": [
+    11,
+    13
+   ]
+  },
+  "flag": {
+   "kind": "point",
+   "lon": -111.6513,
+   "lat": 35.1983
+  },
+  "gallup": {
+   "kind": "point",
+   "lon": -108.7426,
+   "lat": 35.5281
+  }
+ },
+ "stops": [
+  {
+   "keys": [
+    "jed"
+   ],
+   "title": "Jeddito",
+   "noCard": true,
+   "cue": "hook"
+  },
+  {
+   "keys": [
+    "nav"
+   ],
+   "title": {
+    "es": "Nación Navajo",
+    "en": "Navajo Nation"
+   },
+   "rank": "1",
+   "value": {
+    "es": "SÍ",
+    "en": "YES"
+   },
+   "cue": "s1"
+  },
+  {
+   "keys": [
+    "hopi"
+   ],
+   "title": {
+    "es": "Reserva Hopi",
+    "en": "Hopi Reservation"
+   },
+   "rank": "2",
+   "value": "NO",
+   "cue": "s2"
+  },
+  {
+   "keys": [
+    "jed"
+   ],
+   "title": "Jeddito",
+   "rank": "3",
+   "value": {
+    "es": "SÍ",
+    "en": "YES"
+   },
+   "cue": "s3"
+  },
+  {
+   "keys": [
+    "flag",
+    "gallup"
+   ],
+   "title": "Flagstaff → Gallup",
+   "noCard": true,
+   "cue": "s4"
+  }
+ ],
+ "stats": [
+  {
+   "cue": "st67",
+   "text": "1967",
+   "label": {
+    "es": "ARIZONA ADELANTÓ LOS RELOJES",
+    "en": "ARIZONA SPRANG FORWARD"
+   },
+   "until": "st68"
+  },
+  {
+   "cue": "st68",
+   "text": {
+    "es": "21 MAR 1968",
+    "en": "MAR 21, 1968"
+   },
+   "color": "org",
+   "label": {
+    "es": "ARIZONA SE SALIÓ",
+    "en": "ARIZONA OPTED OUT"
+   },
+   "dur": 3.2
+  },
+  {
+   "cue": "stheat",
+   "text": {
+    "es": "CALOR",
+    "en": "HEAT"
+   },
+   "label": {
+    "es": "MÁS SOL DE TARDE = MÁS AIRE ACONDICIONADO",
+    "en": "MORE EVENING SUN = MORE A/C"
+   },
+   "dur": 4.0
+  },
+  {
+   "cue": "stclk",
+   "text": "11:00 | 10:00",
+   "label": {
+    "es": "CAPÍTULO · ESCUELA · EN VERANO",
+    "en": "CHAPTER HOUSE · SCHOOL · SUMMER"
+   },
+   "dur": 4.5
+  },
+  {
+   "cue": "st4x",
+   "text": {
+    "es": "4 CAMBIOS",
+    "en": "4 CHANGES"
+   },
+   "color": "org",
+   "label": {
+    "es": "DE HORA EN UNA RUTA",
+    "en": "OF TIME ON ONE ROUTE"
+   },
+   "until": "cta"
+  }
+ ],
+ "photos": [
+  {
+   "cue": "s2",
+   "off": 2.6,
+   "until": "s3",
+   "uoff": -0.3,
+   "src": "img/2004680445.jpg",
+   "credit": {
+    "es": "Foto: Oraibi, Reserva Hopi, 1903 · Biblioteca del Congreso",
+    "en": "Photo: Oraibi, Hopi Reservation, 1903 · Library of Congress"
+   },
+   "tilt": -1.2,
+   "h": 480
+  }
+ ],
+ "noTags": true
+}
